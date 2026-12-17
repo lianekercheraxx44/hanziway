@@ -9,6 +9,8 @@ interface Props {
   canonical?: string;
   type?: 'website' | 'article';
   publishedAt?: Date;
+  ogImage?: string;
+  noindex?: boolean;
 }
 
 const {
@@ -17,29 +19,94 @@ const {
   canonical,
   type = 'website',
   publishedAt,
+  ogImage = '/og-default.svg',
+  noindex = false,
 } = Astro.props;
 
+const SITE = 'https://learnchinese.com.de';
 const canonicalUrl = canonical ?? new URL(Astro.url.pathname, Astro.site ?? Astro.url).href;
 const fullTitle = title.includes('HanziWay') ? title : `${title} | HanziWay`;
+const ogImageUrl = new URL(ogImage, Astro.site ?? SITE).href;
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'HanziWay',
-  alternateName: 'HanziWay Chinese Learning',
-  url: 'https://learnchinese.com.de',
-  description: 'Free HSK-aligned Chinese learning resources: vocabulary, grammar, reading, culture and practice for learners around the world.',
-  inLanguage: 'en',
-  ...(type === 'article' && publishedAt
-    ? {
-        '@type': 'Article',
-        headline: title,
-        datePublished: publishedAt.toISOString(),
-        author: { '@type': 'Organization', name: 'HanziWay' },
-        publisher: { '@type': 'Organization', name: 'HanziWay' },
-      }
-    : {}),
+// Path segments -> human-readable labels for breadcrumbs
+const sectionLabels: Record<string, string> = {
+  hsk: 'HSK Levels',
+  vocabulary: 'Chinese Vocabulary',
+  grammar: 'Chinese Grammar',
+  reading: 'Chinese Reading',
+  culture: 'Culture Notes',
+  practice: 'Practice',
+  about: 'About',
 };
+
+function labelFor(seg: string): string {
+  if (/^\d$/.test(seg)) return `HSK ${seg}`;
+  return sectionLabels[seg] ?? seg.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+const segments = Astro.url.pathname.split('/').filter(Boolean);
+const crumbs = [{ name: 'Home', url: `${SITE}/` }];
+let acc = '';
+for (const seg of segments) {
+  acc += `/${seg}`;
+  crumbs.push({ name: labelFor(seg), url: `${SITE}${acc}/` });
+}
+const hasBreadcrumbs = segments.length > 0;
+
+const graph: any[] = [
+  {
+    '@type': 'WebSite',
+    '@id': `${SITE}/#website`,
+    name: 'HanziWay',
+    alternateName: 'HanziWay Chinese Learning',
+    url: SITE,
+    description: 'Free HSK-aligned Chinese learning resources: vocabulary, grammar, reading, culture and practice for learners around the world.',
+    inLanguage: 'en',
+    publisher: { '@id': `${SITE}/#organization` },
+  },
+  {
+    '@type': 'Organization',
+    '@id': `${SITE}/#organization`,
+    name: 'HanziWay',
+    url: SITE,
+    description: 'Independent Chinese learning site with original, HSK-aligned study resources.',
+  },
+];
+
+if (hasBreadcrumbs) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    '@id': `${canonicalUrl}#breadcrumb`,
+    itemListElement: crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      item: c.url,
+    })),
+  });
+}
+
+if (type === 'article') {
+  graph.push({
+    '@type': 'Article',
+    '@id': `${canonicalUrl}#article`,
+    headline: title,
+    url: canonicalUrl,
+    mainEntityOfPage: canonicalUrl,
+    inLanguage: 'en',
+    ...(publishedAt
+      ? {
+          datePublished: publishedAt.toISOString(),
+          dateModified: publishedAt.toISOString(),
+        }
+      : {}),
+    author: { '@id': `${SITE}/#organization` },
+    publisher: { '@id': `${SITE}/#organization` },
+    image: ogImageUrl,
+  });
+}
+
+const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
 ---
 
 <!doctype html>
@@ -49,15 +116,19 @@ const jsonLd = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-image-preview:large'} />
     <link rel="canonical" href={canonicalUrl} />
-    <meta property="og:type" content={type} />
+    <meta property="og:type" content={type === 'article' ? 'article' : 'website'} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:site_name" content="HanziWay" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image" content={ogImageUrl} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
