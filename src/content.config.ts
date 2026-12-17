@@ -14,6 +14,7 @@ const vocabulary = defineCollection({
     topic: z.string().default('General'),
     example: z.string(),
     exampleTranslation: z.string(),
+    imageAlt: z.string().optional(),
     publishedAt: z.coerce.date(),
   }),
 });
