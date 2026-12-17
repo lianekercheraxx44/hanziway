@@ -7,6 +7,7 @@ pos: verb
 topic: Food
 example: 我早上吃面包。
 exampleTranslation: I eat bread in the morning.
+imageAlt: A bowl of rice with chopsticks and steam, illustrating eating
 publishedAt: 2026-12-15
 ---
 
