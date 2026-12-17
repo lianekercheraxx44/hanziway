@@ -7,6 +7,7 @@ pos: noun
 topic: People
 example: 这是我的朋友。
 exampleTranslation: This is my friend.
+imageAlt: Two smiling friends standing together
 publishedAt: 2026-12-16
 ---
 
