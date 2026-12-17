@@ -104,6 +104,16 @@ section.block { padding: 3.5rem 0; }
 .word-example { background: var(--paper-2); border-radius: 10px; padding: 1rem 1.2rem; margin-top: 1rem; }
 .word-example .big { font-size: 1.4rem; }
 
+/* Vocabulary illustration */
+.word-hero { display: flex; align-items: center; gap: 2rem; justify-content: space-between; }
+.word-hero-text { flex: 1 1 auto; min-width: 0; }
+.word-illustration { flex: 0 0 260px; margin: 0; }
+.word-illustration img { width: 100%; height: auto; display: block; border-radius: 16px; }
+@media (max-width: 620px) {
+  .word-hero { flex-direction: column-reverse; align-items: stretch; gap: 1rem; }
+  .word-illustration { flex: none; max-width: 320px; margin: 0 auto 0.5rem; }
+}
+
 /* Table */
 table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; }
 th, td { text-align: left; padding: 0.7rem 0.8rem; border-bottom: 1px solid var(--line); font-size: 0.94rem; }
