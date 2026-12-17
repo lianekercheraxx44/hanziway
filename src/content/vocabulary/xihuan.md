@@ -7,6 +7,7 @@ pos: verb
 topic: Feelings
 example: 我喜欢听音乐。
 exampleTranslation: I like listening to music.
+imageAlt: A smiling red heart with sparkles, illustrating to like
 publishedAt: 2026-12-13
 ---
 
