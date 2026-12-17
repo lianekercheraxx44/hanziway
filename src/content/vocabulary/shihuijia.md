@@ -7,6 +7,7 @@ pos: noun
 topic: Time
 example: 我没有时间。
 exampleTranslation: I don't have time.
+imageAlt: A round wall clock, illustrating time
 publishedAt: 2026-12-14
 ---
 
