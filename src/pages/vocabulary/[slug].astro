@@ -1,4 +1,6 @@
 ---
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection, render } from 'astro:content';
 
@@ -17,6 +19,9 @@ export async function getStaticPaths() {
 const { item, related } = Astro.props;
 const { Content } = await render(item);
 const d = item.data;
+const imagePath = `/images/vocabulary/${item.id}.svg`;
+const hasImage = existsSync(resolve(process.cwd(), 'public', `.${imagePath}`));
+const imageAlt = d.imageAlt || `Illustration for the Chinese word ${d.word} (${d.pinyin}), meaning "${d.meaning}"`;
 ---
 
 <BaseLayout
@@ -32,9 +37,18 @@ const d = item.data;
         <span class="tag">{d.level}</span>
         <span class="tag">{d.topic}</span>
       </div>
-      <h1 class="hanzi">{d.word}</h1>
-      <p style="font-size:1.3rem;color:var(--jade);font-weight:700;margin-bottom:0.2rem;">{d.pinyin}</p>
-      <p class="lede">{d.meaning} <span class="muted">· {d.pos}</span></p>
+      <div class="word-hero">
+        <div class="word-hero-text">
+          <h1 class="hanzi">{d.word}</h1>
+          <p style="font-size:1.3rem;color:var(--jade);font-weight:700;margin-bottom:0.2rem;">{d.pinyin}</p>
+          <p class="lede">{d.meaning} <span class="muted">· {d.pos}</span></p>
+        </div>
+        {hasImage && (
+          <figure class="word-illustration">
+            <img src={imagePath} alt={imageAlt} width="400" height="260" loading="eager" />
+          </figure>
+        )}
+      </div>
 
       <div class="word-example">
         <div class="muted" style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;">Example</div>
