@@ -7,6 +7,7 @@ pos: verb
 topic: Communication
 example: 我不知道他的名字。
 exampleTranslation: I don't know his name.
+imageAlt: A glowing lightbulb above a smiling head, illustrating to know
 publishedAt: 2026-12-12
 ---
 
