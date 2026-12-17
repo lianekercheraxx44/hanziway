@@ -80,6 +80,12 @@ The daily job cycles **vocabulary → grammar → reading → culture**, one new
 - Image alt text: describe in English with the keyword where relevant.
 - publishedAt = today's date; keep `changefreq`/canonical consistent with the template.
 
+### Vocabulary illustrations (required for every vocabulary post)
+- Hand-draw an original flat SVG illustration and save it as `public/images/vocabulary/<slug>.svg` (slug must match the Markdown filename — the detail page resolves this path automatically).
+- SVG spec: `viewBox="0 0 400 260"`, rounded background rect `rx=20` in `#f4f1ea`, a soft circular backdrop (#e9eef0 / #f6e3df / #eef1e6), flat shapes with `stroke="#1a2332"`, and only the brand palette: red `#b23a2e`, jade `#2f7d6e`, gold `#c08a2e`, ink `#1a2332`, paper `#f4f1ea`.
+- The picture must make the meaning obvious: literal objects/people for concrete words, symbolic shapes for abstract ones (lightbulb = to know, heart = to like, clock = time).
+- Match the style of existing `xuexi.svg`, `pengyou.svg`, `chi.svg`. Set the word's `imageAlt` frontmatter field with an English description (accessibility + SEO).
+
 ## 4. Measurement cadence (weekly brief)
 
 - Google Search Console: indexed pages, impressions, clicks, average position, top queries.
