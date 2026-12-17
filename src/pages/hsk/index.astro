@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { hskLevels } from '../../data/hsk';
+---
+
+<BaseLayout
+  title="HSK levels explained"
+  description="A clear guide to all six HSK levels — word counts, what you can do at each stage, and where to focus your study."
+>
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">Roadmap</span>
+      <h1>HSK levels, explained</h1>
+      <p>The HSK (Hanyu Shuiping Kaoshi) is a framework for grading Chinese ability. Here is what each level means in plain language, so you can find your starting point.</p>
+    </div>
+
+    <section class="block">
+      <div class="grid grid-2">
+        {hskLevels.map((l) => (
+          <a class="card" href={`/hsk/${l.level}/`}>
+            <div class="meta">{l.words} words · {l.cumulative} cumulative</div>
+            <h3>{l.name} — {l.tagline}</h3>
+            <p>{l.description}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="block" style="border-top:1px solid var(--line);">
+      <h2>A note on our approach</h2>
+      <p class="muted">HanziWay is an independent study resource. We use the HSK levels as an organising framework and write all explanations, examples and readings ourselves. We are not affiliated with any official examination body, and we do not reproduce past exam papers.</p>
+    </section>
+  </div>
+</BaseLayout>

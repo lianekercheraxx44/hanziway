@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { hskLevels, type HskLevel } from '../../data/hsk';
+import { getCollection } from 'astro:content';
+
+export function getStaticPaths() {
+  return hskLevels.map((level) => ({ params: { level: String(level.level) }, props: { level } }));
+}
+
+interface Props { level: HskLevel }
+const { level } = Astro.props;
+
+const allVocab = await getCollection('vocabulary');
+const allGrammar = await getCollection('grammar');
+const allReading = await getCollection('reading');
+
+const levelName = `HSK ${level.level}`;
+const vocab = allVocab.filter((v) => v.data.level === levelName);
+const grammar = allGrammar.filter((g) => g.data.level === levelName);
+const readings = allReading.filter((r) => r.data.level === levelName);
+---
+
+<BaseLayout
+  title={`${level.name} — ${level.tagline}`}
+  description={`${level.description} Explore HanziWay's original ${level.name} vocabulary, grammar and reading resources.`}
+>
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">Chinese level guide</span>
+      <h1>{level.name}: {level.tagline}</h1>
+      <p>{level.description}</p>
+    </div>
+
+    <section class="block">
+      <div class="grid grid-4">
+        <div class="card"><div class="meta">New words</div><h3>{level.words}</h3><p>Words at this level</p></div>
+        <div class="card"><div class="meta">Cumulative</div><h3>{level.cumulative}</h3><p>Words known by the end</p></div>
+        <div class="card"><div class="meta">Main focus</div><h3 style="font-size:1rem;">{level.focus}</h3></div>
+        <div class="card"><div class="meta">Next step</div><h3>{level.level < 6 ? `HSK ${level.level + 1}` : 'Fluency'}</h3><p>{level.level < 6 ? 'Keep building' : 'Keep reading'}</p></div>
+      </div>
+    </section>
+
+    <section class="block" style="border-top:1px solid var(--line);">
+      <h2>What you can do at {level.name}</h2>
+      <ul>
+        {level.skills.map((s) => <li>{s}</li>)}
+      </ul>
+    </section>
+
+    <section class="block" style="border-top:1px solid var(--line);">
+      <div class="section-head"><div><span class="eyebrow">Study materials</span><h2>Resources for {level.name}</h2></div></div>
+      <div class="grid grid-3">
+        <a class="card" href={`/vocabulary/?level=HSK+${level.level}`}><div class="meta">Vocabulary</div><h3>{vocab.length} words</h3><p>Meanings, pinyin and example sentences.</p></a>
+        <a class="card" href={`/grammar/?level=HSK+${level.level}`}><div class="meta">Grammar</div><h3>{grammar.length} points</h3><p>Patterns explained with examples.</p></a>
+        <a class="card" href={`/reading/?level=HSK+${level.level}`}><div class="meta">Reading</div><h3>{readings.length} texts</h3><p>Graded reading practice in context.</p></a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

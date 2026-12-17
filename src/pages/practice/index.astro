@@ -1,0 +1,96 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const questions = [
+  {
+    q: '你好 (nǐ hǎo) means:',
+    options: ['Thank you', 'Hello', 'Goodbye', 'Sorry'],
+    answer: 1,
+  },
+  {
+    q: 'Which word means "to study / to learn"?',
+    options: ['吃 chī', '喝 hē', '学 xué', '睡 shuì'],
+    answer: 2,
+  },
+  {
+    q: '我___学生。(I am a student.)',
+    options: ['是 shì', '有 yǒu', '在 zài', '爱 ài'],
+    answer: 0,
+  },
+  {
+    q: 'The 2nd tone is marked with which diacritic?',
+    options: ['macron ¯', 'acute ´', 'caron ˇ', 'grave `'],
+    answer: 1,
+  },
+  {
+    q: '一口 is the correct measure word for:',
+    options: ['a book', 'a person', 'a language', 'a house'],
+    answer: 2,
+  },
+];
+---
+
+<BaseLayout
+  title="Quick Chinese practice quiz"
+  description="Test what you know with a short original Chinese quiz covering greetings, tones, basic grammar and measure words."
+>
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">Check yourself</span>
+      <h1>Quick practice</h1>
+      <p>Five short questions on the basics. No sign-up, no score tracking — just a quick way to see what you remember.</p>
+    </div>
+
+    <section class="block">
+      <div class="article">
+        <form id="quiz">
+          {questions.map((q, i) => (
+            <div class="card" style="margin-bottom:1rem;">
+              <h3>{i + 1}. {q.q}</h3>
+              {q.options.map((opt, j) => (
+                <label style="display:block;padding:0.3rem 0;cursor:pointer;">
+                  <input type="radio" name={`q${i}`} value={j} /> {opt}
+                </label>
+              ))}
+            </div>
+          ))}
+          <button type="submit" class="btn btn-primary">Check answers</button>
+          <button type="button" class="btn btn-ghost" id="reset">Reset</button>
+        </form>
+        <div id="result" class="word-example" style="display:none;margin-top:1.5rem;">
+          <h3 id="result-title"></h3>
+          <p id="result-detail" class="muted" style="margin:0;"></p>
+        </div>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<script define:vars={{ questions }}>
+  const form = document.getElementById('quiz');
+  const result = document.getElementById('result');
+  const title = document.getElementById('result-title');
+  const detail = document.getElementById('result-detail');
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let score = 0;
+    const missed = [];
+    questions.forEach((q, i) => {
+      const picked = form.querySelector(`input[name="q${i}"]:checked`);
+      if (picked && Number(picked.value) === q.answer) score += 1;
+      else missed.push(i + 1);
+    });
+    title.textContent = `You got ${score} out of ${questions.length}`;
+    detail.textContent = missed.length
+      ? `Review questions ${missed.join(', ')} and try again.`
+      : 'Nice work — you know the basics!';
+    result.style.display = 'block';
+    result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+
+  document.getElementById('reset')?.addEventListener('click', () => {
+    form?.reset();
+    result.style.display = 'none';
+  });
+</script>

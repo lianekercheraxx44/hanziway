@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const items = (await getCollection('reading'))
+  .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
+---
+
+<BaseLayout
+  title="Graded Chinese reading practice"
+  description="Original graded Chinese reading texts by HSK level, with summaries and vocabulary in context."
+>
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">Read in context</span>
+      <h1>Chinese reading practice</h1>
+      <p>Short, original texts written for each level. Reading is the fastest way to make vocabulary stick.</p>
+    </div>
+    <section class="block">
+      {items.length === 0 ? (
+        <p class="empty-note">No readings published yet. New texts are added every day.</p>
+      ) : (
+        <div class="grid grid-3">
+          {items.map((r) => (
+            <a class="card" href={`/reading/${r.id}/`}>
+              <div class="meta">{r.data.level} · {r.data.readTime}</div>
+              <h3>{r.data.title}</h3>
+              <p>{r.data.summary}</p>
+            </a>
+          ))}
+        </div>
+      )}
+    </section>
+  </div>
+</BaseLayout>

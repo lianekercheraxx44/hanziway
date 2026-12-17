@@ -1,0 +1,36 @@
+---
+const path = Astro.url.pathname;
+const links = [
+  { href: '/hsk/', label: 'HSK levels', match: '/hsk' },
+  { href: '/vocabulary/', label: 'Vocabulary', match: '/vocabulary' },
+  { href: '/grammar/', label: 'Grammar', match: '/grammar' },
+  { href: '/reading/', label: 'Reading', match: '/reading' },
+  { href: '/culture/', label: 'Culture', match: '/culture' },
+  { href: '/practice/', label: 'Practice', match: '/practice' },
+];
+const isActive = (match: string) => path.startsWith(match);
+---
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="/" class="brand" aria-label="HanziWay home">
+      <span class="brand-mark hanzi">汉</span>
+      <span>HanziWay</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+      {links.map((l) => (
+        <a href={l.href} class={isActive(l.match) ? 'active' : ''}>{l.label}</a>
+      ))}
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+  </div>
+</header>
+
+<script>
+  const btn = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('#nav-links');
+  btn?.addEventListener('click', () => {
+    nav?.classList.toggle('open');
+    btn.setAttribute('aria-expanded', nav?.classList.contains('open') ? 'true' : 'false');
+  });
+</script>

@@ -1,0 +1,123 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { hskLevels } from '../data/hsk';
+
+const vocab = (await getCollection('vocabulary')).sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf()).slice(0, 3);
+const readings = (await getCollection('reading')).sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf()).slice(0, 3);
+---
+
+<BaseLayout
+  title="Learn Chinese with free HSK resources"
+  description="HanziWay offers original, HSK-aligned Chinese learning resources: vocabulary, grammar, reading, culture and practice. Start free, learn at your own pace."
+>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Chinese learning, made clear</span>
+        <h1>Make Chinese <span style="color:var(--brand)">click.</span></h1>
+        <p class="lead">Original, practical lessons aligned to the HSK framework — built for learners who want to understand real Chinese, not just memorise lists.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/hsk/">Start with HSK 1</a>
+          <a class="btn btn-ghost" href="/vocabulary/">Browse vocabulary</a>
+        </div>
+        <p class="muted" style="font-size:0.82rem;margin-top:1rem;">Free to use · No sign-up · New content every day</p>
+      </div>
+      <div class="hero-card">
+        <div class="hanzi hero-word">学</div>
+        <div class="hero-pinyin">xué</div>
+        <p class="hero-meaning">to study, to learn</p>
+        <div class="row"><span>Character</span><strong>学</strong></div>
+        <div class="row"><span>Pinyin</span><strong>xué · 2nd tone</strong></div>
+        <div class="row"><span>Example</span><strong>我学中文。</strong></div>
+        <div class="row"><span>HSK level</span><strong>HSK 1</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block hsk-band">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Find your level</span>
+          <h2>Six levels, one clear path</h2>
+          <p>Pick the HSK level that matches where you are — or where you want to go.</p>
+        </div>
+      </div>
+      <div class="grid grid-3">
+        {hskLevels.map((l) => (
+          <a class="hsk-item" href={`/hsk/${l.level}/`}>
+            <div class="lv">{l.name}</div>
+            <div class="sub">{l.tagline}</div>
+            <div class="sub" style="margin-top:0.4rem;">{l.words} words</div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Explore</span>
+          <h2>Learn the way that suits you</h2>
+        </div>
+      </div>
+      <div class="grid grid-4">
+        <a class="card" href="/vocabulary/">
+          <div class="meta">Words</div><h3>Vocabulary</h3>
+          <p>High-frequency words with pinyin, meanings and real example sentences.</p>
+        </a>
+        <a class="card" href="/grammar/">
+          <div class="meta">Rules</div><h3>Grammar</h3>
+          <p>Chinese grammar explained simply, with patterns you can actually use.</p>
+        </a>
+        <a class="card" href="/reading/">
+          <div class="meta">Context</div><h3>Reading</h3>
+          <p>Graded readings that build vocabulary in context, level by level.</p>
+        </a>
+        <a class="card" href="/culture/">
+          <div class="meta">Background</div><h3>Culture</h3>
+          <p>Understand the ideas and habits behind the language.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <div><span class="eyebrow">Recently published</span><h2>Fresh from HanziWay</h2></div>
+        <a class="btn btn-ghost" href="/reading/">All readings</a>
+      </div>
+      <div class="grid grid-3">
+        {readings.map((r) => (
+          <a class="card" href={`/reading/${r.id}/`}>
+            <div class="meta">{r.data.level} · {r.data.readTime}</div>
+            <h3>{r.data.title}</h3>
+            <p>{r.data.summary}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <div class="section-head">
+        <div><span class="eyebrow">Word of the day</span><h2>A little, every day</h2></div>
+        <a class="btn btn-ghost" href="/practice/">Try practice</a>
+      </div>
+      <div class="grid grid-3">
+        {vocab.map((w) => (
+          <a class="card" href={`/vocabulary/${w.id}/`}>
+            <div class="meta">{w.data.level} · {w.data.topic}</div>
+            <h3 class="hanzi" style="font-size:1.8rem;">{w.data.word} <span style="font-size:0.9rem;color:var(--jade);font-family:inherit;">{w.data.pinyin}</span></h3>
+            <p>{w.data.meaning}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

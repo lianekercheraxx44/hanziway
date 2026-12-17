@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const items = (await getCollection('vocabulary'))
+  .sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
+const levels = ['All', 'HSK 1', 'HSK 2', 'HSK 3', 'HSK 4', 'HSK 5', 'HSK 6'];
+const topics = [...new Set(items.map((i) => i.data.topic))].sort();
+---
+
+<BaseLayout
+  title="Chinese vocabulary by HSK level"
+  description="Browse original Chinese vocabulary entries with pinyin, meanings, parts of speech and real example sentences, organised by HSK level."
+>
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">Word by word</span>
+      <h1>Chinese vocabulary</h1>
+      <p>Every entry gives you the character, pinyin with tones, a clear meaning and an example sentence you can actually use.</p>
+    </div>
+
+    <section class="block">
+      <div class="muted" style="font-size:0.85rem;margin-bottom:0.8rem;">
+        <strong>Levels:</strong>
+        {levels.map((lv) => <a class="tag" href={lv === 'All' ? '/vocabulary/' : `/vocabulary/?level=${encodeURIComponent(lv)}`}>{lv}</a>)}
+      </div>
+      <div class="muted" style="font-size:0.85rem;margin-bottom:1.4rem;">
+        <strong>Topics:</strong>
+        {topics.map((t) => <a class="tag" href={`/vocabulary/?topic=${encodeURIComponent(t)}`}>{t}</a>)}
+      </div>
+
+      {items.length === 0 ? (
+        <p class="empty-note">No vocabulary published yet. New words are added every day — check back soon.</p>
+      ) : (
+        <div class="grid grid-2">
+          {items.map((w) => (
+            <a class="card" href={`/vocabulary/${w.id}/`}>
+              <div class="meta">{w.data.level} · {w.data.topic}</div>
+              <h3 class="hanzi" style="font-size:1.9rem;margin-bottom:0.1rem;">{w.data.word}</h3>
+              <p style="color:var(--jade);font-weight:700;">{w.data.pinyin}</p>
+              <p>{w.data.meaning}</p>
+              <p class="hanzi muted" style="font-size:0.9rem;">{w.data.example}</p>
+            </a>
+          ))}
+        </div>
+      )}
+    </section>
+  </div>
+</BaseLayout>

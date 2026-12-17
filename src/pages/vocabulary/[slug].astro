@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const items = await getCollection('vocabulary');
+  return items.map((item) => ({ params: { slug: item.id }, props: { item } }));
+}
+
+const { item } = Astro.props;
+const { Content } = await render(item);
+const d = item.data;
+---
+
+<BaseLayout
+  title={`${d.word} (${d.pinyin}) — Chinese vocabulary`}
+  description={`Learn the Chinese word ${d.word} (${d.pinyin}): ${d.meaning}. HSK ${d.level.replace('HSK ', '')} vocabulary with example sentence.`}
+  type="article"
+  publishedAt={d.publishedAt}
+>
+  <div class="container">
+    <article class="article">
+      <div class="meta-line">
+        <a href="/vocabulary/" class="tag tag-brand">Vocabulary</a>
+        <span class="tag">{d.level}</span>
+        <span class="tag">{d.topic}</span>
+      </div>
+      <h1 class="hanzi">{d.word}</h1>
+      <p style="font-size:1.3rem;color:var(--jade);font-weight:700;margin-bottom:0.2rem;">{d.pinyin}</p>
+      <p class="lede">{d.meaning} <span class="muted">· {d.pos}</span></p>
+
+      <div class="word-example">
+        <div class="muted" style="font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;">Example</div>
+        <p class="hanzi big" style="margin:0.4rem 0;">{d.example}</p>
+        <p class="muted" style="margin:0;">{d.exampleTranslation}</p>
+      </div>
+
+      <div class="prose" style="margin-top:2rem;">
+        <Content />
+      </div>
+
+      <p style="margin-top:2rem;"><a class="btn btn-ghost" href="/vocabulary/">← Back to vocabulary</a></p>
+    </article>
+  </div>
+</BaseLayout>
