@@ -7,6 +7,7 @@ pos: verb
 topic: Study
 example: 我每天学习中文。
 exampleTranslation: I study Chinese every day.
+imageAlt: An open book with a pencil, illustrating studying
 publishedAt: 2026-12-17
 ---
 
