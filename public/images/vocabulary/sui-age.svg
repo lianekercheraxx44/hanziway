@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A birthday cake with ten candles">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- candles -->
+  <g stroke="#1a2332" stroke-width="3.5">
+    <rect x="132" y="92" width="11" height="40" rx="3" fill="#b23a2e"/>
+    <rect x="158" y="86" width="11" height="46" rx="3" fill="#c08a2e"/>
+    <rect x="184" y="92" width="11" height="40" rx="3" fill="#2f7d6e"/>
+    <rect x="210" y="86" width="11" height="46" rx="3" fill="#b23a2e"/>
+    <rect x="236" y="92" width="11" height="40" rx="3" fill="#c08a2e"/>
+    <rect x="262" y="86" width="11" height="46" rx="3" fill="#2f7d6e"/>
+  </g>
+  <g fill="#f6c445">
+    <circle cx="137" cy="82" r="6"/><circle cx="163" cy="76" r="6"/><circle cx="189" cy="82" r="6"/>
+    <circle cx="215" cy="76" r="6"/><circle cx="241" cy="82" r="6"/><circle cx="267" cy="76" r="6"/>
+  </g>
+  <!-- cake -->
+  <rect x="118" y="132" width="164" height="52" rx="10" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M118 150 Q150 168 182 150 Q214 168 246 150 Q272 166 282 152 L282 184 L118 184 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- plate -->
+  <ellipse cx="200" cy="196" rx="96" ry="12" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+</svg>

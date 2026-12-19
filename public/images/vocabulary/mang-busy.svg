@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A clock and a stacked to-do list">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- list -->
+  <rect x="202" y="54" width="112" height="152" rx="8" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <g stroke="#1a2332" stroke-width="3.5" stroke-linecap="round">
+    <line x1="232" y1="92" x2="292" y2="92"/><line x1="232" y1="124" x2="292" y2="124"/>
+    <line x1="232" y1="156" x2="292" y2="156"/><line x1="232" y1="188" x2="278" y2="188"/>
+  </g>
+  <g fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M212 90 L220 98 L228 86"/><path d="M212 122 L220 130 L228 118"/><path d="M212 154 L220 162 L228 150"/>
+  </g>
+  <!-- clock -->
+  <circle cx="136" cy="132" r="62" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <line x1="136" y1="132" x2="136" y2="96" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <line x1="136" y1="132" x2="162" y2="146" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="136" cy="132" r="6" fill="#b23a2e"/>
+</svg>

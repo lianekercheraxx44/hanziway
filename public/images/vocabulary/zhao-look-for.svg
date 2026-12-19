@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A magnifying glass over a lost key">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- key -->
+  <circle cx="158" cy="164" r="22" fill="none" stroke="#c08a2e" stroke-width="10"/>
+  <path d="M174 178 L224 206 L224 190 L238 190 L238 204" fill="none" stroke="#c08a2e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- magnifier -->
+  <circle cx="234" cy="106" r="52" fill="#7fb8d6" fill-opacity="0.45" stroke="#1a2332" stroke-width="6"/>
+  <path d="M270 144 L306 188" stroke="#1a2332" stroke-width="12" stroke-linecap="round"/>
+  <path d="M212 88 Q232 76 252 88" fill="none" stroke="#f4f1ea" stroke-width="5" stroke-linecap="round"/>
+  <!-- question mark -->
+  <text x="228" y="124" font-size="34" font-family="sans-serif" font-weight="bold" fill="#b23a2e">?</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A small yellow bird on a branch with a red beak">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- branch -->
+  <path d="M112 198 Q200 182 288 204" stroke="#1a2332" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M246 191 L272 166" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- tail and body -->
+  <path d="M158 138 L116 114 L138 166 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="204" cy="136" rx="58" ry="44" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <!-- wing -->
+  <path d="M180 128 Q212 112 236 142 Q208 164 180 128 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- head, beak, eye -->
+  <circle cx="242" cy="104" r="24" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M264 104 L288 112 L264 120 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="248" cy="100" r="4.5" fill="#1a2332"/>
+  <!-- legs -->
+  <path d="M190 178 L186 194 M216 178 L220 194" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+</svg>

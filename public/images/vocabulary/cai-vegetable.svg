@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Green vegetables on a plate with chopsticks">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- plate -->
+  <ellipse cx="196" cy="186" rx="100" ry="24" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <!-- leaves -->
+  <g stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M150 176 Q126 130 166 112 Q184 146 150 176 Z" fill="#2f7d6e"/>
+    <path d="M196 178 Q174 122 214 100 Q234 142 196 178 Z" fill="#2f7d6e"/>
+    <path d="M238 176 Q226 132 262 116 Q274 154 238 176 Z" fill="#2f7d6e"/>
+  </g>
+  <g stroke="#f4f1ea" stroke-width="2.5" fill="none">
+    <path d="M152 168 L164 126 M198 170 L212 112 M242 168 L258 128"/>
+  </g>
+  <!-- chopsticks -->
+  <path d="M282 54 L318 154 M304 50 L334 150" stroke="#c08a2e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M282 54 L318 154 M304 50 L334 150" stroke="#1a2332" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

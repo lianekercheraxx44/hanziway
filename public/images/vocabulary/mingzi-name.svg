@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A name card with a portrait and a person icon">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- card -->
+  <rect x="98" y="66" width="204" height="128" rx="12" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <!-- portrait -->
+  <circle cx="146" cy="112" r="22" fill="#f6d7c4" stroke="#1a2332" stroke-width="3.5"/>
+  <path d="M116 164 Q116 132 146 132 Q176 132 176 164 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- name lines -->
+  <line x1="192" y1="102" x2="272" y2="102" stroke="#1a2332" stroke-width="7" stroke-linecap="round"/>
+  <line x1="192" y1="124" x2="248" y2="124" stroke="#c08a2e" stroke-width="6" stroke-linecap="round"/>
+  <line x1="192" y1="150" x2="272" y2="150" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <line x1="192" y1="168" x2="232" y2="168" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- sparkle -->
+  <path d="M318 72 L322 84 L334 88 L322 92 L318 104 L314 92 L302 88 L314 84 Z" fill="#b23a2e"/>
+</svg>

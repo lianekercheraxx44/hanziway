@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A clock highlighting the present moment">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- clock -->
+  <circle cx="186" cy="132" r="72" fill="#f4f1ea" stroke="#1a2332" stroke-width="5"/>
+  <g stroke="#1a2332" stroke-width="4" stroke-linecap="round">
+    <line x1="186" y1="68" x2="186" y2="80"/><line x1="186" y1="184" x2="186" y2="196"/>
+    <line x1="122" y1="132" x2="134" y2="132"/><line x1="238" y1="132" x2="250" y2="132"/>
+  </g>
+  <line x1="186" y1="132" x2="186" y2="92" stroke="#b23a2e" stroke-width="6" stroke-linecap="round"/>
+  <line x1="186" y1="132" x2="214" y2="146" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="186" cy="132" r="7" fill="#1a2332"/>
+  <!-- now arrow -->
+  <path d="M266 74 L310 74 L310 118" fill="none" stroke="#c08a2e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M310 122 L300 106 L320 106 Z" fill="#c08a2e"/>
+  <circle cx="288" cy="160" r="18" fill="#b23a2e"/>
+</svg>

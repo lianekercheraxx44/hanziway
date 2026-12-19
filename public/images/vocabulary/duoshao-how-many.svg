@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A price tag with a question mark and a shopping bag">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- price tag -->
+  <path d="M128 90 L212 62 L262 158 L178 186 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="150" cy="98" r="7" fill="#f4f1ea" stroke="#1a2332" stroke-width="3"/>
+  <path d="M196 100 Q182 112 190 126 Q198 134 204 126 L204 142" fill="none" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="204" cy="154" r="4" fill="#1a2332"/>
+  <!-- bag -->
+  <path d="M248 140 L304 140 L314 200 L238 200 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M260 140 Q276 112 292 140" fill="none" stroke="#1a2332" stroke-width="4"/>
+</svg>

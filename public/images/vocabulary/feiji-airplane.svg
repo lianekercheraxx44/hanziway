@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="An airplane flying above a cloud">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- cloud -->
+  <path d="M112 186 Q96 186 96 170 Q96 154 116 154 Q122 134 146 134 Q170 134 176 154 Q198 150 200 170 Q202 186 184 186 Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- plane body -->
+  <path d="M92 116 L286 74 Q306 70 310 86 Q314 100 294 106 L150 142 L128 176 L108 172 L116 136 Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- wing and tail -->
+  <path d="M204 92 L172 150 L206 144 L230 88 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M274 78 L266 54 L286 52 L296 76 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- window -->
+  <circle cx="272" cy="92" r="5" fill="#1a2332"/><circle cx="252" cy="96" r="5" fill="#1a2332"/><circle cx="232" cy="101" r="5" fill="#1a2332"/>
+</svg>

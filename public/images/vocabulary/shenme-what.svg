@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A speech bubble with a large question mark">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- bubble -->
+  <path d="M104 72 Q104 56 122 56 L278 56 Q296 56 296 72 L296 168 Q296 184 278 184 L170 184 L132 216 L136 184 L122 184 Q104 184 104 168 Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M172 92 Q150 100 152 122 Q154 138 178 142 L178 162" fill="none" stroke="#b23a2e" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="178" cy="176" r="7" fill="#b23a2e"/>
+  <!-- small dots -->
+  <circle cx="226" cy="118" r="5" fill="#c08a2e"/><circle cx="248" cy="118" r="5" fill="#c08a2e"/><circle cx="270" cy="118" r="5" fill="#c08a2e"/>
+</svg>

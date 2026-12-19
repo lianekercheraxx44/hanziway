@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A running figure with motion lines">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- motion lines -->
+  <g stroke="#c08a2e" stroke-width="6" stroke-linecap="round">
+    <line x1="66" y1="96" x2="118" y2="96"/><line x1="58" y1="124" x2="104" y2="124"/><line x1="72" y1="152" x2="116" y2="152"/>
+  </g>
+  <!-- head -->
+  <circle cx="228" cy="76" r="22" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <!-- body -->
+  <path d="M218 98 L190 148 L230 164 L254 122 L240 100 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- arms -->
+  <path d="M240 108 L282 92 M208 118 L172 138" stroke="#1a2332" stroke-width="9" stroke-linecap="round"/>
+  <!-- legs -->
+  <path d="M228 162 L276 178 L292 170 M214 158 L176 196 L142 196" fill="none" stroke="#1a2332" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- ground -->
+  <line x1="120" y1="216" x2="310" y2="216" stroke="#2f7d6e" stroke-width="5" stroke-linecap="round"/>
+</svg>

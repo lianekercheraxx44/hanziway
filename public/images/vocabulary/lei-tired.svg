@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A tired seated figure resting with closed eyes">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- chair -->
+  <path d="M138 120 L138 200 M138 168 L214 168 M214 120 L214 200" stroke="#1a2332" stroke-width="7" stroke-linecap="round"/>
+  <!-- slumped body -->
+  <path d="M158 128 Q176 112 196 134 L202 166 L150 166 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- head -->
+  <circle cx="178" cy="100" r="24" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M166 100 Q172 106 178 100 Q184 106 190 100" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- legs -->
+  <path d="M158 166 L152 202 L194 202" fill="none" stroke="#1a2332" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- z symbols -->
+  <path d="M240 84 L258 84 L240 102 L258 102 M272 56 L292 56 L272 76 L292 76" fill="none" stroke="#7fb8d6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

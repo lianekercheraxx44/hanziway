@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A jacket and T-shirt hanging on a clothesline">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- line -->
+  <path d="M72 62 Q200 84 328 62" fill="none" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- shirt -->
+  <path d="M132 78 L110 94 L122 118 L136 110 L136 184 L212 184 L212 110 L226 118 L238 94 L216 78 L190 88 L158 88 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M158 90 Q174 118 190 90" fill="none" stroke="#1a2332" stroke-width="3"/>
+  <!-- hanger and small garment -->
+  <path d="M268 86 L246 104 L290 104 Z" fill="none" stroke="#1a2332" stroke-width="4"/>
+  <path d="M258 106 L250 168 L282 168 L274 106 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+</svg>
