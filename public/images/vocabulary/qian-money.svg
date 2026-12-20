@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A folded banknote beside a small stack of coins">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <rect x="86" y="86" width="176" height="94" rx="10" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="174" cy="133" rx="38" ry="30" fill="none" stroke="#f6c445" stroke-width="5"/>
+  <circle cx="174" cy="133" r="11" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <path d="M104 106 L128 106 M104 120 L128 120 M220 106 L244 106 M220 120 L244 120" stroke="#f6d7c4" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#1a2332" stroke-width="3.5">
+    <ellipse cx="288" cy="180" rx="34" ry="10" fill="#c08a2e"/>
+    <path d="M254 180 L254 168 Q288 178 322 168 L322 180" fill="#c08a2e"/>
+    <ellipse cx="288" cy="168" rx="34" ry="10" fill="#f6c445"/>
+    <path d="M254 168 L254 156 Q288 166 322 156 L322 168" fill="#c08a2e"/>
+    <ellipse cx="288" cy="156" rx="34" ry="10" fill="#c08a2e"/>
+  </g>
+</svg>

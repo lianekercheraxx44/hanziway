@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A simple figure lifting a dumbbell with both hands">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <circle cx="200" cy="82" r="26" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M180 62 Q200 48 220 62" fill="none" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <path d="M166 190 Q166 124 200 124 Q234 124 234 190 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M170 136 Q132 120 112 100 M230 136 Q268 120 288 100" fill="none" stroke="#1a2332" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="108" cy="96" r="10" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="292" cy="96" r="10" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <rect x="66" y="60" width="28" height="72" rx="6" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="306" y="60" width="28" height="72" rx="6" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M94 96 L306 96" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <path d="M178 190 L172 220 M222 190 L228 220" stroke="#1a2332" stroke-width="8" stroke-linecap="round"/>
+</svg>

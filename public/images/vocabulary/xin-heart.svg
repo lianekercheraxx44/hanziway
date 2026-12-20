@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A red heart shape crossed by a simple pulse line">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <path d="M200 206 Q104 138 104 94 Q104 56 142 56 Q174 56 200 96 Q226 56 258 56 Q296 56 296 94 Q296 138 200 206 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M120 116 L164 116 L178 94 L196 142 L216 108 L230 116 L280 116" fill="none" stroke="#f4f1ea" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 116 L164 116 L178 94 L196 142 L216 108 L230 116 L280 116" fill="none" stroke="#1a2332" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A ceramic mug with a handle and two curls of steam">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <path d="M144 108 L150 190 Q152 202 164 202 L226 202 Q238 202 240 190 L246 108 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="195" cy="108" rx="51" ry="13" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="195" cy="108" rx="38" ry="8" fill="#c08a2e"/>
+  <path d="M246 126 Q288 120 288 150 Q288 180 242 176" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <path d="M176 86 Q162 68 178 52 Q190 40 178 26" fill="none" stroke="#1a2332" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M214 86 Q200 68 216 52 Q228 40 216 26" fill="none" stroke="#1a2332" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M168 150 Q196 166 224 150" fill="none" stroke="#f6d7c4" stroke-width="5" stroke-linecap="round"/>
+</svg>

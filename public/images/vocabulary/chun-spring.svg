@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A blossoming branch with a butterfly and a small sun">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <path d="M82 220 Q140 160 226 108 Q272 82 312 64" fill="none" stroke="#1a2332" stroke-width="7" stroke-linecap="round"/>
+  <path d="M170 166 Q160 126 182 104 M232 116 Q250 140 280 142" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#b23a2e" stroke="#1a2332" stroke-width="2.5">
+    <circle cx="182" cy="96" r="9"/><circle cx="166" cy="112" r="9"/><circle cx="198" cy="112" r="9"/>
+    <circle cx="182" cy="128" r="9"/>
+    <circle cx="312" cy="58" r="8"/><circle cx="298" cy="70" r="8"/><circle cx="326" cy="70" r="8"/>
+  </g>
+  <circle cx="182" cy="112" r="6" fill="#f6c445" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="312" cy="70" r="5" fill="#f6c445" stroke="#1a2332" stroke-width="2"/>
+  <path d="M120 136 Q140 112 158 132 Q140 158 120 136 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M120 136 Q100 112 82 130 Q100 156 120 136 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="3"/>
+  <path d="M120 136 L120 160" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="288" cy="186" r="22" fill="#f6c445" stroke="#1a2332" stroke-width="3.5"/>
+  <g stroke="#1a2332" stroke-width="2.5" stroke-linecap="round">
+    <path d="M288 152 L288 144 M288 228 L288 220 M254 186 L246 186 M330 186 L322 186 M264 162 L258 156 M312 210 L318 216 M312 162 L318 156 M264 210 L258 216"/>
+  </g>
+</svg>

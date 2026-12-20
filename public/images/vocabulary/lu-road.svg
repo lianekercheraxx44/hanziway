@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A winding road with a signpost pointing forward">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <path d="M170 222 Q150 174 200 142 Q250 110 226 56" fill="none" stroke="#1a2332" stroke-width="58" stroke-linecap="round"/>
+  <path d="M170 222 Q150 174 200 142 Q250 110 226 56" fill="none" stroke="#c08a2e" stroke-width="50" stroke-linecap="round"/>
+  <path d="M170 214 Q154 172 200 142 Q244 112 228 68" fill="none" stroke="#f4f1ea" stroke-width="3" stroke-dasharray="10 12"/>
+  <rect x="238" y="94" width="68" height="30" rx="5" fill="#2f7d6e" stroke="#1a2332" stroke-width="3.5"/>
+  <path d="M252 109 L292 109" stroke="#f4f1ea" stroke-width="4" stroke-linecap="round"/>
+  <path d="M272 94 L272 124" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="108" cy="68" r="16" fill="#f6c445" stroke="#1a2332" stroke-width="3.5"/>
+  <path d="M96 190 Q88 152 112 136 Q136 152 128 190 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="3.5"/>
+</svg>

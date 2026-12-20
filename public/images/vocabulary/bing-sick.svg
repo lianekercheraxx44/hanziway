@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A thermometer, a medicine bottle and a bandage on a clean surface">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <g transform="rotate(-24 138 130)">
+    <rect x="126" y="60" width="24" height="106" rx="12" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+    <rect x="134" y="108" width="8" height="54" rx="4" fill="#b23a2e"/>
+    <circle cx="138" cy="168" r="12" fill="#b23a2e" stroke="#1a2332" stroke-width="3.5"/>
+    <path d="M150 84 L158 84 M150 100 L158 100 M150 116 L158 116" stroke="#1a2332" stroke-width="3"/>
+  </g>
+  <rect x="196" y="112" width="72" height="90" rx="8" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <rect x="190" y="98" width="84" height="20" rx="5" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="212" y="146" width="40" height="30" rx="4" fill="#f4f1ea" stroke="#1a2332" stroke-width="3"/>
+  <path d="M222 161 L242 161" stroke="#b23a2e" stroke-width="4" stroke-linecap="round"/>
+  <g transform="rotate(18 306 172)">
+    <rect x="276" y="158" width="62" height="26" rx="13" fill="#f6d7c4" stroke="#1a2332" stroke-width="3.5"/>
+    <circle cx="307" cy="171" r="7" fill="#f4f1ea" stroke="#1a2332" stroke-width="2.5"/>
+  </g>
+</svg>

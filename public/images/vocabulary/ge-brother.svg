@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Two boys standing together, the taller one with a hand on the younger boy's shoulder">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <g stroke="#1a2332" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="166" cy="80" r="24" fill="#f6d7c4"/>
+    <path d="M130 188 Q130 122 166 122 Q202 122 202 188 Z" fill="#7fb8d6"/>
+    <path d="M202 150 Q226 138 244 150" fill="none" stroke-width="7"/>
+    <circle cx="254" cy="116" r="19" fill="#f6d7c4"/>
+    <path d="M228 194 Q228 144 254 144 Q280 144 280 194 Z" fill="#b23a2e"/>
+  </g>
+  <circle cx="158" cy="78" r="3" fill="#1a2332"/><circle cx="176" cy="78" r="3" fill="#1a2332"/>
+  <circle cx="248" cy="114" r="2.6" fill="#1a2332"/><circle cx="262" cy="114" r="2.6" fill="#1a2332"/>
+  <path d="M158 94 Q166 100 174 94 M248 126 Q254 131 260 126" fill="none" stroke="#1a2332" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M238 74 Q254 60 270 74" fill="none" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+</svg>
