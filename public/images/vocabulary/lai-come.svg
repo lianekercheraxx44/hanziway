@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A figure walking toward an open red door, illustrating lai meaning to come">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- open door with a figure approaching -->
+  <rect x="246" y="72" width="84" height="124" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M246 72 l-44 -22 l0 146 l44 22 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="248" cy="112" r="6" fill="#1a2332"/>
+  <circle cx="148" cy="104" r="17" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M128 182 q0 -62 20 -62 q20 0 20 62 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M184 148 q26 -8 44 0" fill="none" stroke="#b23a2e" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 7"/>
+</svg>

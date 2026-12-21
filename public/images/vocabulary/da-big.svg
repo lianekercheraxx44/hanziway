@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A large red house beside a much smaller green house, illustrating da meaning big">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- big red house with a small neighbour -->
+  <path d="M120 128 L178 84 L236 128 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="132" y="126" width="92" height="78" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="166" y="158" width="26" height="46" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <path d="M268 166 L292 148 L316 166 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="274" y="165" width="36" height="39" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M114 92 q86 -56 172 0" fill="none" stroke="#c08a2e" stroke-width="4" stroke-dasharray="8 8"/>
+</svg>

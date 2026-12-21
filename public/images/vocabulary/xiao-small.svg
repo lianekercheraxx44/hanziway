@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A very small red house inside a large empty circle, illustrating xiao meaning small">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- tiny house in a large empty circle -->
+  <circle cx="200" cy="132" r="72" fill="none" stroke="#2f7d6e" stroke-width="3" stroke-dasharray="6 9"/>
+  <path d="M178 140 L200 122 L222 140 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="184" y="139" width="32" height="30" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <rect x="196" y="151" width="8" height="18" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M244 186 q14 -16 28 0" fill="none" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+</svg>

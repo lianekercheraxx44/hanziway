@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A student with a backpack holding an open book, illustrating xuesheng meaning student">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- student with backpack and book -->
+  <circle cx="200" cy="92" r="24" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M164 198 q0 -78 36 -78 q36 0 36 78 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="146" y="130" width="30" height="52" rx="10" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M148 144 q-12 2 -12 12" fill="none" stroke="#1a2332" stroke-width="3"/>
+  <path d="M198 158 l32 -10 l0 44 l-32 10 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M214 154 v44" stroke="#1a2332" stroke-width="3"/>
+</svg>

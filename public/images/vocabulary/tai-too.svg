@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A gold price tag with a rising red arrow, illustrating tai meaning too expensive">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- price tag with an upward arrow -->
+  <path d="M126 92 h104 l54 54 l-104 104 l-54 -54 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="156" cy="122" r="9" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <path d="M186 176 l32 -46 M186 130 h32 v46" fill="none" stroke="#b23a2e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M282 108 q16 -18 32 0" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+</svg>

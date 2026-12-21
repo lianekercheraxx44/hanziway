@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A steaming bowl of soup with a spoon, illustrating tang meaning soup">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- steaming bowl of soup with a spoon -->
+  <path d="M134 140 q0 66 66 66 q66 0 66 -66 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="140" rx="66" ry="14" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M168 110 q-12 -18 0 -34 M200 106 q-12 -18 0 -34 M232 110 q-12 -18 0 -34" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M248 128 q34 -6 44 10 q-18 12 -44 4" fill="#f4f1ea" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M138 206 h124" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+</svg>

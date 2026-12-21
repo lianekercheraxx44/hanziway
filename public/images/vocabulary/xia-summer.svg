@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A bright sun beside a beach umbrella, illustrating xia meaning summer">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- sun and beach umbrella -->
+  <circle cx="164" cy="104" r="34" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M164 54 v-14 M164 168 v-14 M114 104 h-14 M228 104 h-14 M128 68 l-10 -10 M214 154 l-10 -10 M200 68 l10 -10 M114 154 l10 -10" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M250 200 q0 -70 52 -70 q52 0 52 70 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M302 130 v82" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <path d="M250 200 h104" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+</svg>

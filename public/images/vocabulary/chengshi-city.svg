@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A skyline of tall buildings above a road, illustrating chengshi meaning city">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- city skyline and road -->
+  <rect x="118" y="126" width="52" height="82" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <rect x="176" y="86" width="56" height="122" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="238" y="112" width="50" height="96" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M190 106 h12 M190 126 h12 M190 146 h12 M250 132 h26 M250 152 h26" stroke="#f4f1ea" stroke-width="4"/>
+  <path d="M104 210 L172 168 L228 168 L296 210 Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M200 174 v-14 M200 190 v-10 M200 206 v-10" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+</svg>

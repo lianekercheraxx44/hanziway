@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A snowman wearing a red scarf, illustrating dong meaning winter">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- snowman with scarf and snowflakes -->
+  <circle cx="200" cy="172" r="40" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="200" cy="112" r="28" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="190" cy="108" r="3" fill="#1a2332"/><circle cx="210" cy="108" r="3" fill="#1a2332"/>
+  <path d="M196 118 l4 6 l4 -6" fill="none" stroke="#b23a2e" stroke-width="3" stroke-linecap="round"/>
+  <path d="M174 138 q26 14 52 0 l0 12 q-26 12 -52 0 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M224 146 l18 26" stroke="#b23a2e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M124 84 v24 M112 96 h24 M116 88 l16 16 M132 88 l-16 16" stroke="#7fb8d6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M282 78 v18 M273 87 h18" stroke="#7fb8d6" stroke-width="3" stroke-linecap="round"/>
+</svg>

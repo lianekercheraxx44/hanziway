@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A red thumbs-up with small gold rays, illustrating hao meaning good">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- thumbs up -->
+  <path d="M160 188 h96 v-16 q0 -10 -10 -10 h-30 l6 -44 q2 -16 -12 -18 q-12 -1 -16 12 l-12 40 h-22 q-10 0 -10 10 v16 q0 10 10 10 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="146" y="176" width="22" height="38" rx="6" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M256 78 l10 -14 M274 98 l16 -8 M258 122 l14 10" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+</svg>
