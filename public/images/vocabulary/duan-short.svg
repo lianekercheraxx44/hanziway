@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A short red pencil beside a longer green pencil">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <g transform="rotate(-12 150 130)">
+    <rect x="130" y="112" width="76" height="20" rx="3" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+    <path d="M206 112 l16 10 -16 10 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  </g>
+  <g transform="rotate(-12 250 130)">
+    <rect x="190" y="152" width="150" height="20" rx="3" fill="#2f7d6e" stroke="#1a2332" stroke-width="3"/>
+    <path d="M340 152 l18 10 -18 10 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  </g>
+  <path d="M128 82 v-16 m-8 8 h16 M270 74 v-16 m-8 8 h16" stroke="#c08a2e" stroke-width="3" stroke-linecap="round"/>
+</svg>

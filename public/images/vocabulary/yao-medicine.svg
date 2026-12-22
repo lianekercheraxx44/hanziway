@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A medicine bottle and two capsules">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <rect x="136" y="92" width="76" height="102" rx="10" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <rect x="130" y="76" width="88" height="22" rx="6" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M174 124 v40 M154 144 h40" stroke="#b23a2e" stroke-width="8" stroke-linecap="round"/>
+  <g transform="rotate(-28 266 152)">
+    <rect x="238" y="142" width="56" height="22" rx="11" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+    <path d="M266 142 v22" stroke="#1a2332" stroke-width="3"/>
+  </g>
+  <g transform="rotate(18 258 196)">
+    <rect x="236" y="188" width="46" height="18" rx="9" fill="#2f7d6e" stroke="#1a2332" stroke-width="3"/>
+    <path d="M259 188 v18" stroke="#1a2332" stroke-width="3"/>
+  </g>
+</svg>

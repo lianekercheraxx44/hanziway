@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Hands under a running tap with soap bubbles">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <path d="M138 64 h64 v18 h-28 v18" fill="none" stroke="#1a2332" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174 100 v18" stroke="#7fb8d6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M170 124 q4 10 4 20" fill="none" stroke="#7fb8d6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M132 170 q22 -26 46 -6 q10 8 2 18 q-14 16 -34 4 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M268 170 q-22 -26 -46 -6 q-10 8 -2 18 q14 16 34 4 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <g fill="#f4f1ea" stroke="#2f7d6e" stroke-width="2">
+    <circle cx="174" cy="196" r="9"/><circle cx="206" cy="204" r="6"/><circle cx="232" cy="192" r="8"/>
+  </g>
+</svg>

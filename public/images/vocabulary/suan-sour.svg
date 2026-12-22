@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A yellow lemon with a puckered expression">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <ellipse cx="196" cy="146" rx="62" ry="46" transform="rotate(-14 196 146)" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M242 106 q18 -18 30 -8 q-16 2 -24 16" fill="#2f7d6e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M156 104 l10 20 M236 104 l-10 20" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="176" cy="138" r="5" fill="#1a2332"/><circle cx="216" cy="136" r="5" fill="#1a2332"/>
+  <path d="M184 166 q12 -10 24 0 q-12 16 -24 0 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A drawstring money bag filled with gold coins">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <path d="M148 108 q-24 50 -6 88 q58 28 116 0 q18 -38 -6 -88 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M162 104 q38 -18 76 0 l-8 18 q-30 -12 -60 0 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <g fill="#f6c445" stroke="#1a2332" stroke-width="3">
+    <circle cx="180" cy="84" r="16"/><circle cx="216" cy="76" r="16"/><circle cx="244" cy="94" r="12"/>
+  </g>
+  <path d="M184 164 h32 M200 150 v30" stroke="#f6c445" stroke-width="6" stroke-linecap="round"/>
+</svg>

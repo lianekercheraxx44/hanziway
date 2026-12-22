@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Two houses standing close together with a short arrow">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <g stroke="#1a2332" stroke-width="4" stroke-linejoin="round">
+    <path d="M112 140 l34 -30 34 30 Z" fill="#b23a2e"/>
+    <rect x="120" y="140" width="52" height="52" fill="#f6d7c4"/>
+    <path d="M222 140 l34 -30 34 30 Z" fill="#b23a2e"/>
+    <rect x="230" y="140" width="52" height="52" fill="#f6d7c4"/>
+  </g>
+  <path d="M182 168 h38 m-10 -8 10 8 -10 8" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 208 h180" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+</svg>
