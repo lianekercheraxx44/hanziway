@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A folded leather wallet with a banknote and a coin, illustrating the Chinese word for wallet">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- banknote behind -->
+  <rect x="122" y="66" width="150" height="72" rx="5" fill="#2f7d6e" stroke="#1a2332" stroke-width="3.5"/>
+  <circle cx="197" cy="102" r="20" fill="none" stroke="#f6c445" stroke-width="3"/>
+  <!-- wallet body -->
+  <rect x="110" y="112" width="180" height="96" rx="10" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M110 148 L290 148" stroke="#1a2332" stroke-width="3"/>
+  <path d="M110 168 Q200 188 290 168 L290 208 Q200 224 110 208 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- clasp -->
+  <rect x="184" y="138" width="32" height="22" rx="4" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <!-- coin -->
+  <circle cx="302" cy="188" r="20" fill="#f6c445" stroke="#1a2332" stroke-width="3.5"/>
+  <circle cx="302" cy="188" r="12" fill="none" stroke="#c08a2e" stroke-width="2.5"/>
+</svg>

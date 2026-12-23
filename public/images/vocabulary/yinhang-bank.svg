@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A classical bank building with columns and a gold coin, illustrating the Chinese word for bank">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- pediment -->
+  <path d="M112 96 L200 44 L288 96 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="200" cy="78" r="10" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <!-- entablature -->
+  <rect x="116" y="96" width="168" height="16" rx="3" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <!-- columns -->
+  <g fill="#ffffff" stroke="#1a2332" stroke-width="4">
+    <rect x="132" y="112" width="20" height="76" rx="3"/>
+    <rect x="172" y="112" width="20" height="76" rx="3"/>
+    <rect x="212" y="112" width="20" height="76" rx="3"/>
+    <rect x="252" y="112" width="20" height="76" rx="3"/>
+  </g>
+  <!-- steps -->
+  <rect x="112" y="188" width="176" height="12" rx="2" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="102" y="200" width="196" height="12" rx="2" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <!-- coin -->
+  <circle cx="318" cy="72" r="26" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M310 62 L318 72 L326 62 M318 72 L318 86 M308 78 L328 78" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+</svg>

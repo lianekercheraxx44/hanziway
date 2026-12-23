@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="An oval framed mirror with a shine and a small stand, illustrating the Chinese word for mirror">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- stand -->
+  <rect x="190" y="196" width="20" height="22" rx="3" fill="#c08a2e" stroke="#1a2332" stroke-width="3.5"/>
+  <ellipse cx="200" cy="220" rx="52" ry="10" fill="#c08a2e" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- frame -->
+  <ellipse cx="200" cy="122" rx="66" ry="84" fill="#c08a2e" stroke="#1a2332" stroke-width="4.5"/>
+  <ellipse cx="200" cy="122" rx="52" ry="70" fill="#7fb8d6" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- shine -->
+  <path d="M170 84 L226 54 L240 68 L184 98 Z" fill="#ffffff" opacity="0.85"/>
+  <path d="M166 118 L216 90 L226 102 L176 130 Z" fill="#ffffff" opacity="0.7"/>
+  <!-- reflection dot -->
+  <circle cx="228" cy="158" r="8" fill="#f6c445" stroke="#1a2332" stroke-width="2.5"/>
+</svg>

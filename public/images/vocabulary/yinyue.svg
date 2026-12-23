@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A drum and floating musical notes, illustrating the Chinese word for music">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- drum -->
+  <path d="M130 144 L130 196 Q200 216 270 196 L270 144 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="144" rx="70" ry="18" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <g stroke="#f6c445" stroke-width="3">
+    <line x1="148" y1="164" x2="148" y2="200"/><line x1="200" y1="172" x2="200" y2="208"/><line x1="252" y1="164" x2="252" y2="200"/>
+  </g>
+  <!-- drumsticks -->
+  <line x1="112" y1="98" x2="168" y2="136" stroke="#c08a2e" stroke-width="5" stroke-linecap="round"/>
+  <line x1="288" y1="98" x2="232" y2="136" stroke="#c08a2e" stroke-width="5" stroke-linecap="round"/>
+  <!-- notes -->
+  <g fill="#1a2332">
+    <ellipse cx="160" cy="86" rx="12" ry="9" transform="rotate(-20 160 86)"/>
+    <ellipse cx="238" cy="74" rx="12" ry="9" transform="rotate(-20 238 74)"/>
+  </g>
+  <g fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round">
+    <path d="M170 84 L170 44 L214 34 L214 70"/>
+    <path d="M248 72 L248 40 L286 32"/>
+    <path d="M170 44 L214 34"/>
+  </g>
+  <path d="M238 74 L286 64" fill="none" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="286" cy="64" rx="12" ry="9" transform="rotate(-20 286 64)" fill="#1a2332"/>
+</svg>

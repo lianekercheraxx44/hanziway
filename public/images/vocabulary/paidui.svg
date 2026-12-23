@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Three people standing in an orderly queue behind rope posts, illustrating the Chinese word for queuing">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- queue posts and rope -->
+  <line x1="92" y1="196" x2="92" y2="224" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="92" cy="192" r="8" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M92 194 Q150 216 206 194" fill="none" stroke="#b23a2e" stroke-width="4" stroke-linecap="round"/>
+  <line x1="206" y1="196" x2="206" y2="224" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="206" cy="192" r="8" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <!-- three queued people -->
+  <g stroke="#1a2332" stroke-width="3.5" stroke-linecap="round">
+    <circle cx="132" cy="104" r="20" fill="#f6d7c4"/>
+    <path d="M112 184 L116 136 Q132 126 148 136 L152 184 Z" fill="#2f7d6e"/>
+    <circle cx="206" cy="96" r="20" fill="#f6d7c4"/>
+    <path d="M186 184 L190 128 Q206 118 222 128 L226 184 Z" fill="#b23a2e"/>
+    <circle cx="280" cy="104" r="20" fill="#f6d7c4"/>
+    <path d="M260 184 L264 136 Q280 126 296 136 L300 184 Z" fill="#7fb8d6"/>
+  </g>
+  <!-- floor line -->
+  <line x1="96" y1="224" x2="312" y2="224" stroke="#1a2332" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

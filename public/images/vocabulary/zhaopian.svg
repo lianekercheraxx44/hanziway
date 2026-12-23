@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A bordered photograph of a mountain and sun, illustrating the Chinese word for photograph">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- photo card -->
+  <rect x="102" y="52" width="196" height="156" rx="6" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <rect x="116" y="66" width="168" height="112" rx="2" fill="#7fb8d6" stroke="#1a2332" stroke-width="3"/>
+  <!-- sun -->
+  <circle cx="244" cy="94" r="15" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <!-- hills -->
+  <path d="M116 178 L160 120 L196 158 L228 126 L284 178 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M160 120 L174 136 L146 136 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="2"/>
+  <!-- tape corners -->
+  <path d="M92 62 L124 44 L132 58 L100 76 Z" fill="#f6c445" stroke="#1a2332" stroke-width="2.5"/>
+  <path d="M276 204 L308 186 L316 200 L284 218 Z" fill="#f6c445" stroke="#1a2332" stroke-width="2.5"/>
+  <!-- caption line -->
+  <line x1="128" y1="194" x2="240" y2="194" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+</svg>

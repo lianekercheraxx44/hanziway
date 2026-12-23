@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="An airport control tower and a small airplane in the sky, illustrating the Chinese word for airport">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- tower -->
+  <path d="M124 208 L138 114 L182 114 L196 208 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="128" y="82" width="64" height="34" rx="4" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <path d="M118 82 L160 58 L202 82 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="160" y1="58" x2="160" y2="46" stroke="#1a2332" stroke-width="3"/>
+  <g stroke="#1a2332" stroke-width="3">
+    <line x1="140" y1="90" x2="140" y2="108"/><line x1="160" y1="90" x2="160" y2="108"/><line x1="180" y1="90" x2="180" y2="108"/>
+  </g>
+  <!-- airplane -->
+  <g transform="rotate(-14 272 96)">
+    <path d="M222 96 L318 96 Q328 96 326 104 L314 110 L262 110 L244 142 L230 142 L240 110 L214 110 Q204 108 222 96 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M270 96 L286 68 L298 68 L292 96 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <!-- runway -->
+  <rect x="88" y="208" width="224" height="10" rx="3" fill="#1a2332"/>
+  <g stroke="#f6c445" stroke-width="3">
+    <line x1="110" y1="213" x2="130" y2="213"/><line x1="150" y1="213" x2="170" y2="213"/>
+    <line x1="190" y1="213" x2="210" y2="213"/><line x1="230" y1="213" x2="250" y2="213"/>
+  </g>
+</svg>

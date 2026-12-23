@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A park with a tree, bench and pond under a sunny sky, illustrating the Chinese word for park">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- sun -->
+  <circle cx="304" cy="72" r="20" fill="#f6c445" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- tree -->
+  <rect x="122" y="140" width="16" height="58" rx="3" fill="#c08a2e" stroke="#1a2332" stroke-width="3.5"/>
+  <circle cx="130" cy="112" r="38" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="104" cy="130" r="24" fill="#2f7d6e" stroke="#1a2332" stroke-width="3.5"/>
+  <circle cx="156" cy="130" r="24" fill="#2f7d6e" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- bench -->
+  <rect x="176" y="158" width="86" height="10" rx="3" fill="#b23a2e" stroke="#1a2332" stroke-width="3.5"/>
+  <rect x="176" y="140" width="86" height="10" rx="3" fill="#b23a2e" stroke="#1a2332" stroke-width="3.5"/>
+  <line x1="188" y1="168" x2="188" y2="194" stroke="#1a2332" stroke-width="4"/>
+  <line x1="250" y1="168" x2="250" y2="194" stroke="#1a2332" stroke-width="4"/>
+  <!-- pond -->
+  <ellipse cx="258" cy="206" rx="74" ry="16" fill="#7fb8d6" stroke="#1a2332" stroke-width="3.5"/>
+  <path d="M230 204 q12 -6 24 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <line x1="88" y1="198" x2="312" y2="198" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+</svg>

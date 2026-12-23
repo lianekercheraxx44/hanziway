@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A round wristwatch with a strap and clock hands, illustrating the Chinese word for wristwatch">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- strap -->
+  <rect x="174" y="44" width="52" height="58" rx="6" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="174" y="158" width="52" height="58" rx="6" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <g stroke="#f6d7c4" stroke-width="3">
+    <line x1="174" y1="64" x2="226" y2="64"/><line x1="174" y1="196" x2="226" y2="196"/>
+  </g>
+  <!-- case -->
+  <circle cx="200" cy="130" r="52" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="200" cy="130" r="40" fill="#ffffff" stroke="#1a2332" stroke-width="3"/>
+  <!-- hour marks -->
+  <g stroke="#1a2332" stroke-width="3" stroke-linecap="round">
+    <line x1="200" y1="94" x2="200" y2="102"/><line x1="200" y1="158" x2="200" y2="166"/>
+    <line x1="164" y1="130" x2="172" y2="130"/><line x1="228" y1="130" x2="236" y2="130"/>
+  </g>
+  <!-- hands -->
+  <path d="M200 130 L200 108 M200 130 L218 140" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="200" cy="130" r="4" fill="#b23a2e"/>
+  <!-- crown -->
+  <rect x="252" y="122" width="10" height="16" rx="3" fill="#1a2332"/>
+</svg>

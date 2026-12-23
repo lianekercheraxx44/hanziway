@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A folded paper map with roads and a red location pin, illustrating the Chinese word for map">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- folded map -->
+  <path d="M84 80 L160 62 L240 80 L316 62 L316 190 L240 208 L160 190 L84 208 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="#1a2332" stroke-width="3">
+    <line x1="160" y1="62" x2="160" y2="190"/>
+    <line x1="240" y1="80" x2="240" y2="208"/>
+  </g>
+  <!-- roads -->
+  <path d="M100 164 Q150 132 190 148 T300 112" fill="none" stroke="#f6c445" stroke-width="8" stroke-linecap="round"/>
+  <path d="M100 164 Q150 132 190 148 T300 112" fill="none" stroke="#1a2332" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- river -->
+  <path d="M120 80 Q144 112 120 140" fill="none" stroke="#7fb8d6" stroke-width="7" stroke-linecap="round"/>
+  <!-- pin -->
+  <path d="M218 138 c-14 0 -24 10 -24 23 c0 17 24 37 24 37 s24 -20 24 -37 c0 -13 -10 -23 -24 -23 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="218" cy="160" r="8" fill="#ffffff" stroke="#1a2332" stroke-width="2.5"/>
+</svg>

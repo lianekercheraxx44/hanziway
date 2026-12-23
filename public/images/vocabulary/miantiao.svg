@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A bowl of noodles with chopsticks lifting strands and green garnish, illustrating the Chinese word for noodles">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- chopsticks -->
+  <g stroke="#c08a2e" stroke-width="5" stroke-linecap="round">
+    <line x1="228" y1="52" x2="274" y2="128"/>
+    <line x1="246" y1="46" x2="286" y2="124"/>
+  </g>
+  <!-- lifted noodles -->
+  <g fill="none" stroke="#f6c445" stroke-width="5" stroke-linecap="round">
+    <path d="M242 82 q-14 24 8 44 q16 16 -4 34"/>
+    <path d="M254 84 q-10 26 10 46 q12 14 -6 30"/>
+  </g>
+  <g fill="none" stroke="#1a2332" stroke-width="1.5">
+    <path d="M242 82 q-14 24 8 44 q16 16 -4 34"/>
+  </g>
+  <!-- broth and toppings -->
+  <ellipse cx="200" cy="154" rx="76" ry="18" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="164" cy="152" rx="16" ry="8" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M214 150 q10 -16 22 -4 q-6 14 -22 4 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="3"/>
+  <!-- bowl -->
+  <path d="M124 154 Q132 222 200 222 Q268 222 276 154 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 196 q50 16 100 0" fill="none" stroke="#f6d7c4" stroke-width="4" stroke-linecap="round"/>
+  <rect x="172" y="220" width="56" height="10" rx="3" fill="#1a2332"/>
+</svg>

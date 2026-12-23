@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A wrapped gift box with a red ribbon and bow, illustrating the Chinese word for gift">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- bow -->
+  <path d="M200 86 Q156 42 150 72 Q150 94 200 86 Q250 94 250 72 Q244 42 200 86 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="200" cy="86" r="10" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <!-- box -->
+  <rect x="118" y="94" width="164" height="112" rx="6" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="108" y="86" width="184" height="26" rx="5" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <!-- vertical ribbon -->
+  <rect x="188" y="86" width="24" height="120" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <!-- small tag -->
+  <path d="M240 112 L280 112 L280 142 L260 152 L240 142 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="248" cy="120" r="3" fill="#1a2332"/>
+</svg>
