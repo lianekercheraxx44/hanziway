@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A cluster of small golden stars twinkling in a dark-blue night circle, illustrating the Chinese word 星星">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+<!-- crescent moon -->
+  <path d="M148 84 A32 32 0 1 0 186 128 A26 26 0 1 1 148 84 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- big star -->
+  <path d="M246 94 L254 114 L276 114 L258 128 L265 150 L246 136 L227 150 L234 128 L216 114 L238 114 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- small stars -->
+  <g fill="#f6d7c4" stroke="#1a2332" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M152 164 L157 176 L170 176 L160 184 L164 196 L152 188 L140 196 L144 184 L134 176 L147 176 Z"/>
+    <path d="M274 168 L278 178 L289 178 L280 185 L283 195 L274 189 L265 195 L268 185 L259 178 L270 178 Z"/>
+  </g>
+  <circle cx="208" cy="72" r="4" fill="#ffffff"/>
+  <circle cx="282" cy="126" r="3.5" fill="#ffffff"/>
+</svg>

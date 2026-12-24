@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A bright golden sun with short rays above a soft horizon, illustrating the Chinese word 太阳">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+<!-- rays -->
+  <g stroke="#c08a2e" stroke-width="6" stroke-linecap="round">
+    <line x1="200" y1="42" x2="200" y2="62"/>
+    <line x1="200" y1="186" x2="200" y2="206"/>
+    <line x1="112" y1="130" x2="132" y2="130"/>
+    <line x1="268" y1="130" x2="288" y2="130"/>
+    <line x1="138" y1="68" x2="152" y2="82"/>
+    <line x1="248" y1="178" x2="262" y2="192"/>
+    <line x1="262" y1="68" x2="248" y2="82"/>
+    <line x1="152" y1="178" x2="138" y2="192"/>
+  </g>
+  <!-- sun -->
+  <circle cx="200" cy="130" r="50" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="184" cy="120" r="4" fill="#1a2332"/>
+  <circle cx="216" cy="120" r="4" fill="#1a2332"/>
+  <path d="M186 142 Q200 154 214 142" fill="none" stroke="#1a2332" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- horizon -->
+  <path d="M104 214 Q200 202 296 214" fill="none" stroke="#2f7d6e" stroke-width="5" stroke-linecap="round"/>
+</svg>

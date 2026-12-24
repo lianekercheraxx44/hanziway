@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A black-and-white giant panda sitting and holding a bamboo shoot, illustrating the Chinese word 熊猫">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+<!-- bamboo -->
+  <g stroke="#1a2332" stroke-width="3.5" stroke-linecap="round">
+    <line x1="286" y1="70" x2="286" y2="216" stroke="#2f7d6e" stroke-width="10"/>
+    <line x1="286" y1="118" x2="286" y2="118" stroke="#1a2332" stroke-width="3"/>
+    <line x1="286" y1="168" x2="286" y2="168" stroke="#1a2332" stroke-width="3"/>
+    <path d="M286 110 Q310 92 322 100 Q310 118 286 110 Z" fill="#2f7d6e"/>
+    <path d="M286 154 Q262 136 250 146 Q264 164 286 154 Z" fill="#2f7d6e"/>
+  </g>
+  <!-- ears -->
+  <circle cx="148" cy="88" r="21" fill="#1a2332"/>
+  <circle cx="232" cy="88" r="21" fill="#1a2332"/>
+  <!-- body -->
+  <ellipse cx="190" cy="188" rx="56" ry="46" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="154" cy="184" rx="16" ry="22" fill="#1a2332" transform="rotate(18 154 184)"/>
+  <ellipse cx="226" cy="184" rx="16" ry="22" fill="#1a2332" transform="rotate(-18 226 184)"/>
+  <!-- head -->
+  <ellipse cx="190" cy="128" rx="58" ry="50" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="168" cy="126" rx="15" ry="19" fill="#1a2332" transform="rotate(-18 168 126)"/>
+  <ellipse cx="212" cy="126" rx="15" ry="19" fill="#1a2332" transform="rotate(18 212 126)"/>
+  <circle cx="168" cy="126" r="4" fill="#ffffff"/>
+  <circle cx="212" cy="126" r="4" fill="#ffffff"/>
+  <ellipse cx="190" cy="150" rx="8" ry="6" fill="#1a2332"/>
+  <path d="M190 156 Q182 166 174 160 M190 156 Q198 166 206 160" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+</svg>

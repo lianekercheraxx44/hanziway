@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A grey-blue elephant with a curved trunk and large ears, illustrating the Chinese word 大象">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+<!-- back ear -->
+  <ellipse cx="244" cy="116" rx="38" ry="46" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <!-- body -->
+  <ellipse cx="200" cy="158" rx="70" ry="52" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <path d="M148 190 L148 220 Q156 226 166 220 L166 192" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M224 192 L224 220 Q234 226 242 220 L242 190" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- tail -->
+  <path d="M268 150 Q290 158 286 184" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- head -->
+  <circle cx="176" cy="112" r="42" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="204" cy="118" rx="28" ry="38" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <!-- trunk -->
+  <path d="M166 132 Q150 162 166 192 Q174 206 196 198 Q204 194 202 184 Q188 188 182 178 Q174 158 186 138 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- tusk -->
+  <path d="M184 144 Q200 152 212 144 Q202 166 186 152 Z" fill="#ffffff" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="164" cy="108" r="4.5" fill="#1a2332"/>
+</svg>

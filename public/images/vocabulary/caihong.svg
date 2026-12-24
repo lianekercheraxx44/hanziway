@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A seven-band arched rainbow spanning two fluffy clouds, illustrating the Chinese word 彩虹">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+<!-- rainbow arcs -->
+  <g fill="none" stroke-width="10" stroke-linecap="round">
+    <path d="M116 190 A84 84 0 0 1 284 190" stroke="#b23a2e"/>
+    <path d="M128 190 A72 72 0 0 1 272 190" stroke="#f6c445"/>
+    <path d="M140 190 A60 60 0 0 1 260 190" stroke="#2f7d6e"/>
+    <path d="M152 190 A48 48 0 0 1 248 190" stroke="#7fb8d6"/>
+    <path d="M164 190 A36 36 0 0 1 236 190" stroke="#c08a2e"/>
+  </g>
+  <!-- clouds -->
+  <g fill="#ffffff" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M104 206 a18 18 0 0 1 18 -18 a22 22 0 0 1 40 -6 a18 18 0 0 1 24 24 Z"/>
+    <path d="M214 206 a18 18 0 0 1 18 -18 a22 22 0 0 1 40 -6 a18 18 0 0 1 24 24 Z"/>
+  </g>
+</svg>

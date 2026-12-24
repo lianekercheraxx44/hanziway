@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A simple stylised human ear in warm skin tone with an inner curve, illustrating the Chinese word 耳朵">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+<!-- sound waves -->
+  <g fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round">
+    <path d="M126 100 Q110 130 126 160"/>
+    <path d="M112 86 Q88 130 112 174"/>
+  </g>
+  <!-- outer ear -->
+  <path d="M212 66 Q158 60 156 118 Q152 146 172 158 Q182 164 182 178 Q182 194 200 196 Q228 198 236 172 Q246 136 230 116 Q218 102 222 88 Q224 74 212 66 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- inner curve -->
+  <path d="M206 96 Q180 92 182 122 Q184 140 200 142 Q214 144 212 160" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <path d="M198 112 Q208 116 202 128" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+</svg>

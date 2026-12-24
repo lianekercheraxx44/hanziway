@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Rolling sand dunes with a camel silhouette under a golden sun, illustrating the Chinese word 沙漠">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+<!-- sun -->
+  <circle cx="272" cy="82" r="24" fill="#f6c445" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- far dune -->
+  <path d="M104 168 Q160 118 216 152 Q260 128 296 156 L296 206 L104 206 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- near dune -->
+  <path d="M104 206 Q174 158 232 186 Q264 176 296 190 L296 220 L104 220 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- camel -->
+  <g fill="#b23a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round">
+    <path d="M164 170 Q168 150 184 150 Q192 138 202 150 Q218 150 222 170 L220 190 L214 190 L214 174 L176 174 L176 190 L170 190 Z"/>
+    <path d="M164 164 Q152 158 150 142 Q148 132 156 130 Q158 138 162 144 Q168 150 172 154 Z"/>
+  </g>
+  <circle cx="154" cy="136" r="2.5" fill="#1a2332"/>
+</svg>
