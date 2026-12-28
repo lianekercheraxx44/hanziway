@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="An upright black and white penguin on a small ice floe, illustrating 企鹅 (penguin)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- ice floe -->
+  <path d="M110 204 L290 204 L276 222 L124 222 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- flippers -->
+  <path d="M158 122 Q124 140 128 174 Q144 176 162 156 Z" fill="#1a2332" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M242 122 Q276 140 272 174 Q256 176 238 156 Z" fill="#1a2332" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- body -->
+  <path d="M200 54 Q252 54 256 128 Q258 190 228 206 L172 206 Q142 190 144 128 Q148 54 200 54 Z" fill="#1a2332" stroke="#1a2332" stroke-width="4"/>
+  <!-- belly -->
+  <path d="M200 100 Q230 100 232 148 Q232 192 200 198 Q168 192 168 148 Q170 100 200 100 Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- eyes -->
+  <circle cx="182" cy="92" r="5" fill="#f4f1ea"/>
+  <circle cx="218" cy="92" r="5" fill="#f4f1ea"/>
+  <circle cx="182" cy="92" r="2.5" fill="#1a2332"/>
+  <circle cx="218" cy="92" r="2.5" fill="#1a2332"/>
+  <!-- beak -->
+  <path d="M190 108 L210 108 L200 124 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <!-- feet -->
+  <path d="M174 204 Q158 214 166 220 L192 220 L194 204 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M226 204 Q242 214 234 220 L208 220 L206 204 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+</svg>

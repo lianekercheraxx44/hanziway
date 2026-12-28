@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A red-combed chicken beside an egg, illustrating 鸡 (chicken)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- tail feathers -->
+  <path d="M250 132 Q288 92 282 126 Q302 108 292 146 Q276 162 250 154 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- body -->
+  <path d="M142 118 Q178 88 228 104 Q266 122 252 166 Q226 198 170 190 Q134 182 142 118 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <!-- wing -->
+  <path d="M180 136 Q214 126 232 148 Q216 174 182 164 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- legs -->
+  <path d="M180 190 L176 214 M160 214 L192 214" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <path d="M222 190 L226 214 M208 214 L240 214" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- comb -->
+  <path d="M132 104 Q128 82 142 88 Q146 70 158 84 Q168 72 172 94 L164 110 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- head -->
+  <circle cx="146" cy="118" r="24" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="138" cy="114" r="4" fill="#1a2332"/>
+  <!-- beak -->
+  <path d="M124 122 L104 130 L124 136 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- wattle -->
+  <ellipse cx="128" cy="140" rx="6" ry="9" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <!-- egg -->
+  <ellipse cx="294" cy="194" rx="17" ry="22" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+</svg>

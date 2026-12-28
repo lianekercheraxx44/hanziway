@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A rounded handbag with a handle and clasp, illustrating 包 (bag)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- handle -->
+  <path d="M158 108 C158 58 242 58 242 108" fill="none" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M124 108 L276 108 L286 206 Q200 220 114 206 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- flap -->
+  <path d="M124 108 Q200 138 276 108 L276 136 Q200 162 124 136 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- clasp -->
+  <rect x="188" y="134" width="24" height="20" rx="4" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="200" cy="144" r="3" fill="#1a2332"/>
+  <!-- stitch -->
+  <path d="M136 190 Q200 202 264 190" fill="none" stroke="#f6d7c4" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+</svg>

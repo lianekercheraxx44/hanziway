@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Two curved yellow bananas with a green leaf, illustrating 香蕉 (banana)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- leaf -->
+  <path d="M150 76 Q200 50 252 78 Q216 98 150 76 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M154 76 L246 78" stroke="#1a2332" stroke-width="2.5"/>
+  <!-- back banana -->
+  <path d="M128 118 Q158 196 250 196 Q282 194 288 176 Q240 182 202 160 Q168 140 160 108 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- front banana -->
+  <path d="M112 108 Q136 200 230 210 Q270 212 282 190 Q234 198 190 174 Q150 152 144 100 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- tips -->
+  <path d="M110 106 L142 98 L144 110 Z" fill="#1a2332"/>
+  <path d="M276 186 L286 190 L280 200 Z" fill="#1a2332"/>
+  <!-- highlight -->
+  <path d="M158 132 Q182 174 232 188" fill="none" stroke="#f6d7c4" stroke-width="5" stroke-linecap="round"/>
+</svg>

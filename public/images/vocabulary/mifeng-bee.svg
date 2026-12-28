@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A striped bee hovering above a flower, illustrating 蜜蜂 (bee)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- flower -->
+  <path d="M200 214 L200 180" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="200" cy="172" r="12" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <g fill="#b23a2e" stroke="#1a2332" stroke-width="3">
+    <circle cx="200" cy="150" r="11"/><circle cx="222" cy="172" r="11"/>
+    <circle cx="200" cy="194" r="11"/><circle cx="178" cy="172" r="11"/>
+  </g>
+  <!-- wings -->
+  <ellipse cx="176" cy="104" rx="28" ry="16" transform="rotate(-28 176 104)" fill="#7fb8d6" stroke="#1a2332" stroke-width="3.5"/>
+  <ellipse cx="224" cy="104" rx="28" ry="16" transform="rotate(28 224 104)" fill="#7fb8d6" stroke="#1a2332" stroke-width="3.5"/>
+  <!-- body -->
+  <ellipse cx="200" cy="130" rx="48" ry="32" transform="rotate(-12 200 130)" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <!-- stripes -->
+  <g stroke="#1a2332" stroke-width="9">
+    <line x1="192" y1="100" x2="184" y2="158"/>
+    <line x1="216" y1="105" x2="208" y2="160"/>
+  </g>
+  <!-- stinger -->
+  <path d="M248 138 L262 144 L248 150 Z" fill="#1a2332"/>
+  <!-- head and antennae -->
+  <circle cx="154" cy="124" r="18" fill="#1a2332"/>
+  <circle cx="148" cy="120" r="3.5" fill="#f4f1ea"/>
+  <path d="M144 110 Q134 88 124 88 M158 108 Q156 86 146 82" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+</svg>

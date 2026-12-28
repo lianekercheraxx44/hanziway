@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A blue toothbrush with bristles and a tube of toothpaste, illustrating 牙刷 (toothbrush)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- toothpaste tube -->
+  <path d="M240 66 L286 76 L274 182 L226 174 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="246" y="184" width="24" height="16" rx="3" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <path d="M250 102 L274 106 M248 122 L272 126" stroke="#f4f1ea" stroke-width="5" stroke-linecap="round"/>
+  <!-- toothpaste blob -->
+  <path d="M258 174 Q254 190 260 200 Q270 204 276 196 Q278 186 270 174 Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="3"/>
+  <!-- toothbrush handle -->
+  <path d="M96 206 L186 128 L200 142 L110 220 Q100 226 96 206 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- head and bristles -->
+  <path d="M184 130 L210 106 L224 120 L198 144 Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <g stroke="#1a2332" stroke-width="3" stroke-linecap="round">
+    <line x1="190" y1="118" x2="198" y2="126"/>
+    <line x1="196" y1="112" x2="204" y2="120"/>
+    <line x1="202" y1="106" x2="210" y2="114"/>
+    <line x1="208" y1="100" x2="216" y2="108"/>
+  </g>
+  <!-- sparkle -->
+  <path d="M136 86 L140 98 L152 102 L140 106 L136 118 L132 106 L120 102 L132 98 Z" fill="#f6c445" stroke="#1a2332" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

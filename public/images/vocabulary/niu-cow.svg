@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A spotted cow with horns and a pink snout in a meadow, illustrating 牛 (cow)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- grass -->
+  <path d="M112 206 Q200 194 288 206" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+  <!-- horns -->
+  <path d="M150 98 Q132 72 148 62 Q156 78 169 86" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M250 98 Q268 72 252 62 Q244 78 231 86" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- ears -->
+  <ellipse cx="138" cy="112" rx="20" ry="11" transform="rotate(-18 138 112)" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="262" cy="112" rx="20" ry="11" transform="rotate(18 262 112)" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <!-- head -->
+  <path d="M152 96 Q200 82 248 96 L256 162 Q200 190 144 162 Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- patch -->
+  <path d="M152 98 Q174 90 188 94 L182 128 Q164 134 148 124 Z" fill="#1a2332"/>
+  <!-- snout -->
+  <ellipse cx="200" cy="164" rx="46" ry="30" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="184" cy="162" r="4" fill="#1a2332"/>
+  <circle cx="216" cy="162" r="4" fill="#1a2332"/>
+  <path d="M190 178 Q200 184 210 178" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="178" cy="128" r="5" fill="#1a2332"/>
+  <circle cx="222" cy="128" r="5" fill="#1a2332"/>
+</svg>

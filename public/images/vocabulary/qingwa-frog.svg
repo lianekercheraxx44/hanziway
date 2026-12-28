@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A green frog sitting on a lily pad, illustrating 青蛙 (frog)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- pond ripple -->
+  <ellipse cx="200" cy="206" rx="92" ry="16" fill="#7fb8d6" stroke="#1a2332" stroke-width="3"/>
+  <!-- lily pad -->
+  <path d="M124 186 A80 26 0 1 1 276 186 L200 186 L216 176 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- back legs -->
+  <path d="M146 166 Q118 154 126 178 Q132 192 154 186" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M254 166 Q282 154 274 178 Q268 192 246 186" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- body -->
+  <ellipse cx="200" cy="148" rx="54" ry="44" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="200" cy="160" rx="34" ry="26" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <!-- eye bumps -->
+  <circle cx="172" cy="104" r="18" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="228" cy="104" r="18" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="172" cy="102" r="7" fill="#f4f1ea" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="228" cy="102" r="7" fill="#f4f1ea" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="172" cy="102" r="3.5" fill="#1a2332"/>
+  <circle cx="228" cy="102" r="3.5" fill="#1a2332"/>
+  <!-- smile -->
+  <path d="M172 152 Q200 172 228 152" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+</svg>

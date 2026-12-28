@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A round brass compass with a red and blue needle pointing south, illustrating 指南针 (compass)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- casing -->
+  <circle cx="200" cy="130" r="78" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="200" cy="130" r="64" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="200" cy="130" r="52" fill="none" stroke="#7fb8d6" stroke-width="2.5" stroke-dasharray="4 6"/>
+  <!-- tick marks -->
+  <g stroke="#1a2332" stroke-width="3" stroke-linecap="round">
+    <line x1="200" y1="76" x2="200" y2="86"/>
+    <line x1="200" y1="174" x2="200" y2="184"/>
+    <line x1="146" y1="130" x2="156" y2="130"/>
+    <line x1="244" y1="130" x2="254" y2="130"/>
+  </g>
+  <!-- needle -->
+  <path d="M200 88 L214 130 L200 130 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M200 172 L186 130 L200 130 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="200" cy="130" r="7" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <!-- top ring -->
+  <circle cx="200" cy="44" r="10" fill="none" stroke="#1a2332" stroke-width="4"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A bamboo calligraphy brush beside an inkstone and ink drop, illustrating 毛笔 (calligraphy brush)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- inkstone -->
+  <path d="M110 184 Q200 174 290 184 L282 214 Q200 224 118 214 Z" fill="#1a2332" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="188" rx="72" ry="12" fill="#7fb8d6" stroke="#f4f1ea" stroke-width="2"/>
+  <!-- bamboo shaft -->
+  <path d="M128 58 L214 144 L198 160 L112 74 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M122 74 L170 122 M140 56 L188 104" stroke="#1a2332" stroke-width="2.5"/>
+  <!-- binding -->
+  <path d="M196 146 L216 166 L204 178 L184 158 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- bristles -->
+  <path d="M204 174 Q222 190 246 210 Q214 208 192 186 Z" fill="#1a2332" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- ink drop -->
+  <path d="M282 108 c-8 14 -12 20 -12 26 a12 12 0 0 0 24 0 c0 -6 -4 -12 -12 -26 Z" fill="#1a2332"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A round stamped mooncake beside a crescent moon, illustrating 月饼 (mooncake)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- crescent moon -->
+  <path d="M294 58 A28 28 0 1 0 318 100 A22 22 0 1 1 294 58 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- scalloped cake -->
+  <g fill="#c08a2e" stroke="#1a2332" stroke-width="3.5">
+    <circle cx="166" cy="96" r="24"/><circle cx="200" cy="84" r="24"/><circle cx="234" cy="96" r="24"/>
+    <circle cx="248" cy="130" r="24"/><circle cx="234" cy="164" r="24"/><circle cx="200" cy="176" r="24"/>
+    <circle cx="166" cy="164" r="24"/><circle cx="152" cy="130" r="24"/>
+  </g>
+  <circle cx="200" cy="130" r="62" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="200" cy="130" r="48" fill="none" stroke="#b23a2e" stroke-width="4" stroke-dasharray="10 6"/>
+  <!-- stamped pattern -->
+  <circle cx="200" cy="130" r="26" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M188 130 Q200 112 212 130 Q200 148 188 130 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="2.5"/>
+  <circle cx="200" cy="130" r="4" fill="#1a2332"/>
+</svg>
