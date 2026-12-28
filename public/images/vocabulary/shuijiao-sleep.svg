@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A cosy bed with a pillow, a crescent moon and a small night lamp, illustrating 睡觉 (to sleep)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- moon -->
+  <path d="M276 52 a22 22 0 1 0 24 30 a18 18 0 1 1 -24 -30 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <!-- zzz as zigzag strokes -->
+  <path d="M250 92 l12 0 l-12 12 l12 0 M274 78 l10 0 l-10 10 l10 0" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- bed frame -->
+  <rect x="108" y="150" width="184" height="34" rx="6" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M120 184 L120 208 M280 184 L280 208" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <!-- headboard -->
+  <rect x="108" y="112" width="16" height="72" rx="5" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <!-- mattress and pillow -->
+  <rect x="124" y="126" width="166" height="26" rx="6" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <rect x="132" y="114" width="52" height="24" rx="10" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <!-- blanket -->
+  <path d="M192 126 L290 126 L290 152 L192 152 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M192 126 L192 152" stroke="#1a2332" stroke-width="3"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A sliced watermelon showing red flesh and black seeds beside a whole melon, illustrating 西瓜 (watermelon)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- whole melon -->
+  <ellipse cx="152" cy="140" rx="58" ry="48" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M124 98 Q112 140 124 182 M152 92 Q142 140 152 188 M180 98 Q190 140 180 182" fill="none" stroke="#1a2332" stroke-width="3"/>
+  <path d="M152 92 Q154 78 166 76" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- triangular slice -->
+  <path d="M212 196 L290 90 L284 196 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M206 198 L290 198 L284 186 L214 186 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="248" cy="158" rx="3.5" ry="6" fill="#1a2332"/>
+  <ellipse cx="266" cy="142" rx="3.5" ry="6" fill="#1a2332"/>
+  <ellipse cx="264" cy="172" rx="3.5" ry="6" fill="#1a2332"/>
+</svg>

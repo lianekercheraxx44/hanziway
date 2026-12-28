@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A tall two-door refrigerator with a magnet and a vegetable drawer, illustrating 冰箱 (refrigerator)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- fridge body -->
+  <rect x="146" y="44" width="108" height="172" rx="10" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <!-- freezer divider -->
+  <line x1="146" y1="104" x2="254" y2="104" stroke="#1a2332" stroke-width="4"/>
+  <!-- handles -->
+  <path d="M236 66 L236 90 M236 120 L236 148" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <!-- magnet note -->
+  <rect x="164" y="122" width="40" height="34" rx="3" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="184" cy="120" r="5" fill="#b23a2e" stroke="#1a2332" stroke-width="2"/>
+  <line x1="172" y1="136" x2="196" y2="136" stroke="#1a2332" stroke-width="2"/>
+  <line x1="172" y1="146" x2="190" y2="146" stroke="#1a2332" stroke-width="2"/>
+  <!-- feet -->
+  <path d="M160 216 L160 222 M240 216 L240 222" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <!-- cool vapour lines -->
+  <path d="M276 78 q8 -10 0 -20 M292 92 q8 -10 0 -20" fill="none" stroke="#7fb8d6" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A flat-screen television on a low stand showing a simple landscape, illustrating 电视 (television)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- screen -->
+  <rect x="104" y="56" width="192" height="124" rx="10" fill="#1a2332" stroke="#1a2332" stroke-width="4"/>
+  <rect x="114" y="66" width="172" height="104" rx="4" fill="#7fb8d6"/>
+  <!-- landscape on screen -->
+  <circle cx="246" cy="94" r="16" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <path d="M114 170 L156 124 L188 152 L218 118 L286 170 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <!-- base -->
+  <path d="M200 180 L200 196 M164 200 L236 200" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <rect x="156" y="198" width="88" height="10" rx="4" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A sharpened yellow pencil with an eraser end drawing a line, illustrating 铅笔 (pencil)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- drawn line -->
+  <path d="M96 208 Q150 190 214 210 Q260 224 306 204" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+  <!-- pencil body rotated -->
+  <g transform="rotate(-32 200 130)">
+    <rect x="122" y="118" width="150" height="26" rx="3" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+    <rect x="272" y="118" width="20" height="26" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+    <rect x="286" y="118" width="14" height="26" rx="4" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+    <path d="M122 118 L94 131 L122 144 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M104 127 L94 131 L104 135 Z" fill="#1a2332"/>
+    <line x1="130" y1="124" x2="266" y2="124" stroke="#c08a2e" stroke-width="3"/>
+  </g>
+</svg>

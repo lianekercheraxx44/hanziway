@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A round birthday cake with cream frosting, strawberries and small candles, illustrating 蛋糕 (cake)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- candles -->
+  <rect x="164" y="68" width="10" height="34" rx="2" fill="#7fb8d6" stroke="#1a2332" stroke-width="3"/>
+  <rect x="195" y="60" width="10" height="42" rx="2" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <rect x="226" y="68" width="10" height="34" rx="2" fill="#2f7d6e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M169 66 q-7 -12 0 -18 q7 6 0 18 Z M200 58 q-7 -12 0 -18 q7 6 0 18 Z M231 66 q-7 -12 0 -18 q7 6 0 18 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="2"/>
+  <!-- cake body -->
+  <path d="M134 108 L266 108 L266 186 Q200 198 134 186 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="200" cy="108" rx="66" ry="14" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <!-- frosting drips -->
+  <path d="M140 114 q8 18 18 4 q10 16 20 2 q12 16 22 2 q12 16 22 2 q10 16 18 2 q8 14 18 -4" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- strawberries -->
+  <circle cx="160" cy="100" r="8" fill="#b23a2e" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="240" cy="100" r="8" fill="#b23a2e" stroke="#1a2332" stroke-width="2"/>
+  <!-- plate -->
+  <ellipse cx="200" cy="194" rx="80" ry="10" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A simple wooden chair with a backrest beside a small table, illustrating the Chinese word 椅子 (chair)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- chair back -->
+  <rect x="152" y="62" width="96" height="62" rx="10" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <line x1="170" y1="78" x2="230" y2="78" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <line x1="170" y1="96" x2="230" y2="96" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- seat -->
+  <rect x="142" y="124" width="116" height="18" rx="6" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <!-- legs -->
+  <path d="M156 142 L150 206 M244 142 L250 206" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <path d="M162 124 L162 72 M238 124 L238 72" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <path d="M156 180 L244 180" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- small cushion -->
+  <rect x="160" y="112" width="80" height="12" rx="5" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+</svg>

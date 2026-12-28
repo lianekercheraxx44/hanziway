@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A folded newspaper with headline blocks and a small photo, illustrating 报纸 (newspaper)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- back sheet -->
+  <path d="M118 58 L274 58 Q282 126 272 202 L116 202 Q126 130 118 58 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- front sheet -->
+  <path d="M136 58 L286 58 L286 204 L136 204 Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="4"/>
+  <!-- masthead -->
+  <rect x="152" y="72" width="118" height="18" rx="3" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <line x1="152" y1="102" x2="270" y2="102" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- photo -->
+  <rect x="152" y="114" width="60" height="46" fill="#7fb8d6" stroke="#1a2332" stroke-width="3"/>
+  <path d="M152 160 L174 132 L192 148 L212 120 L212 160 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="2"/>
+  <!-- text columns -->
+  <path d="M224 116 L270 116 M224 130 L270 130 M224 144 L264 144 M224 158 L270 158 M152 176 L270 176 M152 188 L252 188" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+</svg>

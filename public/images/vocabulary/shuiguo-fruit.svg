@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A bowl of colourful fruit including an apple, banana and grapes, illustrating 水果 (fruit)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- banana -->
+  <path d="M128 128 Q162 82 218 112 Q190 96 158 120 Q144 132 128 128 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- apple -->
+  <circle cx="176" cy="146" r="30" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M176 116 Q178 102 190 100" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <path d="M180 106 Q196 96 200 108 Q190 116 180 106 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="2"/>
+  <!-- grapes -->
+  <circle cx="232" cy="132" r="12" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="248" cy="132" r="12" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="240" cy="148" r="12" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="224" cy="148" r="11" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <!-- bowl -->
+  <path d="M116 154 L284 154 Q276 208 200 208 Q124 208 116 154 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M124 172 L276 172" stroke="#1a2332" stroke-width="3"/>
+</svg>

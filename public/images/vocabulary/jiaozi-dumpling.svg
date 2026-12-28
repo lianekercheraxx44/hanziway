@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A plate of crescent-shaped dumplings with a small dipping bowl, illustrating 饺子 (dumplings)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- plate -->
+  <ellipse cx="200" cy="178" rx="92" ry="24" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <ellipse cx="200" cy="174" rx="74" ry="14" fill="#ffffff" stroke="#1a2332" stroke-width="3"/>
+  <!-- dumpling 1 -->
+  <path d="M132 156 Q152 106 184 152 Q158 168 132 156 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M138 154 q6 -8 12 0 q6 -8 12 0 q6 -8 12 0" fill="none" stroke="#1a2332" stroke-width="2"/>
+  <!-- dumpling 2 -->
+  <path d="M178 158 Q200 104 234 156 Q206 174 178 158 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M186 156 q6 -8 12 0 q6 -8 12 0 q6 -8 12 0" fill="none" stroke="#1a2332" stroke-width="2"/>
+  <!-- dumpling 3 -->
+  <path d="M222 156 Q242 112 268 154 Q244 168 222 156 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- dipping bowl -->
+  <path d="M278 188 L316 188 Q312 212 297 212 Q282 212 278 188 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <ellipse cx="297" cy="188" rx="19" ry="5" fill="#1a2332" stroke="#1a2332" stroke-width="2"/>
+  <!-- chopsticks -->
+  <path d="M112 86 L226 128 M112 100 L224 140" stroke="#c08a2e" stroke-width="5" stroke-linecap="round"/>
+</svg>

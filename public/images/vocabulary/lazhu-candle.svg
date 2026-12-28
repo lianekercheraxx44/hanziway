@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A lit cream candle in a holder with a warm flame and a small pool of wax, illustrating 蜡烛 (candle)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- flame -->
+  <path d="M200 44 q-16 22 -8 36 q8 12 16 0 q8 -14 -8 -36 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <path d="M200 58 q-6 10 -3 16 q3 6 6 0 q3 -6 -3 -16 Z" fill="#b23a2e"/>
+  <!-- wick -->
+  <line x1="200" y1="80" x2="200" y2="92" stroke="#1a2332" stroke-width="3"/>
+  <!-- candle -->
+  <path d="M172 92 L228 92 L228 180 Q200 188 172 180 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <!-- wax drips -->
+  <path d="M176 96 q8 22 14 6 q6 18 12 4" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <!-- holder -->
+  <ellipse cx="200" cy="188" rx="48" ry="12" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M170 192 L164 208 L236 208 L230 192" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- glow rays -->
+  <path d="M156 66 L144 58 M244 66 L256 58 M200 32 L200 22" stroke="#f6c445" stroke-width="4" stroke-linecap="round"/>
+</svg>

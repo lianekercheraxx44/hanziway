@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A cylindrical AA battery with a positive terminal and a small lightning bolt, illustrating 电池 (battery)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- battery rotated slightly -->
+  <g transform="rotate(-18 200 130)">
+    <rect x="240" y="104" width="14" height="52" rx="3" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+    <rect x="126" y="94" width="116" height="72" rx="8" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+    <rect x="126" y="94" width="32" height="72" rx="8" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+    <line x1="158" y1="94" x2="158" y2="166" stroke="#1a2332" stroke-width="4"/>
+    <!-- lightning bolt -->
+    <path d="M210 106 L190 134 L204 134 L194 158 L222 126 L208 126 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="170" y1="112" x2="170" y2="148" stroke="#f4f1ea" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

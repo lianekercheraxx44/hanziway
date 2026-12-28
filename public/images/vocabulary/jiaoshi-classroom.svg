@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A bright classroom with a blackboard, rows of desks and a teacher's podium, illustrating 教室 (classroom)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- blackboard -->
+  <rect x="112" y="54" width="176" height="84" rx="6" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M134 78 L198 78 M134 96 L220 96 M134 114 L182 114" stroke="#f4f1ea" stroke-width="4" stroke-linecap="round"/>
+  <rect x="106" y="138" width="188" height="8" rx="3" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <!-- teacher desk -->
+  <rect x="166" y="152" width="68" height="24" rx="3" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M174 176 L174 198 M226 176 L226 198" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- two student desks -->
+  <rect x="108" y="188" width="46" height="16" rx="3" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <rect x="246" y="188" width="46" height="16" rx="3" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <path d="M114 204 L114 216 M148 204 L148 216 M252 204 L252 216 M286 204 L286 216" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+</svg>
