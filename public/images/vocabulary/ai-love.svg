@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A large red heart with a small spark, illustrating 爱 (love)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- heart -->
+  <path d="M200 214 C176 194 116 158 116 116 C116 78 164 68 200 104 C236 68 284 78 284 116 C284 158 224 194 200 214Z" fill="#b23a2e" stroke="#1a2332" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M148 112 Q152 92 170 90" fill="none" stroke="#f6d7c4" stroke-width="6" stroke-linecap="round"/>
+  <!-- spark -->
+  <path d="M286 66 V92 M274 79 H298 M114 54 V74 M104 64 H124" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+</svg>

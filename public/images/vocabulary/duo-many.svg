@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A basket overflowing with many fruits, illustrating 多 (many)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- fruit -->
+  <circle cx="150" cy="102" r="24" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="200" cy="86" r="24" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="250" cy="102" r="24" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="176" cy="136" r="24" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="226" cy="136" r="24" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <!-- basket -->
+  <path d="M112 146 H288 L274 214 H126 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M146 148 C146 92 254 92 254 148" fill="none" stroke="#1a2332" stroke-width="5"/>
+  <path d="M140 174 H260 M146 196 H254" stroke="#1a2332" stroke-width="3"/>
+</svg>

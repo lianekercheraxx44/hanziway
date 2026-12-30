@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A blue gem with a green check mark, illustrating 真 (real)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- gem -->
+  <path d="M200 62 L266 112 L234 200 H166 L134 112Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M134 112 H266 M166 200 L200 112 L234 200 M200 62 L180 112 L200 200 L220 112Z" fill="none" stroke="#1a2332" stroke-width="3"/>
+  <!-- check -->
+  <circle cx="292" cy="180" r="38" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M274 180 L286 192 L312 166" fill="none" stroke="#f4f1ea" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M94 68 V90 M84 79 H104" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+</svg>

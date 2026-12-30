@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A head with a bright lightbulb above it, illustrating 明白 (understand)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- bulb -->
+  <path d="M166 96 Q166 62 200 62 Q234 62 234 96 Q234 116 218 128 L218 140 H182 V128 Q166 116 166 96Z" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M182 150 H218 M186 160 H214" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 46 V34 M148 60 L138 50 M252 60 L262 50 M142 104 H128 M258 104 H272" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+  <!-- head -->
+  <path d="M132 218 V196 Q132 152 200 152 Q268 152 268 196 V218" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="178" cy="190" r="4" fill="#1a2332"/><circle cx="222" cy="190" r="4" fill="#1a2332"/>
+  <path d="M184 210 Q200 220 216 210" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+</svg>

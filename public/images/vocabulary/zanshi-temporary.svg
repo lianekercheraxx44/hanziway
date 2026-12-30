@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="An hourglass with falling sand, illustrating 暂时 (temporary)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- top and bottom caps -->
+  <rect x="120" y="48" width="160" height="24" rx="8" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="120" y="188" width="160" height="24" rx="8" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <!-- glass -->
+  <path d="M144 72 Q144 116 196 130 Q144 144 144 188 M256 72 Q256 116 204 130 Q256 144 256 188" fill="none" stroke="#1a2332" stroke-width="5"/>
+  <!-- sand -->
+  <path d="M156 84 Q200 72 244 84 Q238 108 200 118 Q162 108 156 84Z" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <path d="M158 178 Q200 190 242 178 Q234 156 200 146 Q166 156 158 178Z" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <path d="M200 122 V146" stroke="#c08a2e" stroke-width="4" stroke-dasharray="4 5" stroke-linecap="round"/>
+</svg>

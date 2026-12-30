@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Two people helping each other lift a box, illustrating 帮 (help)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- floor -->
+  <path d="M100 214 H300" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+  <!-- left person -->
+  <circle cx="136" cy="100" r="22" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M136 122 L126 176 L108 210 M136 130 L154 174 L170 208 M126 140 L104 158" fill="none" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <!-- right person -->
+  <circle cx="264" cy="100" r="22" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M264 122 L274 176 L292 210 M264 130 L246 174 L230 208 M274 140 L296 158" fill="none" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <!-- shared box -->
+  <rect x="156" y="136" width="88" height="64" rx="6" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M200 136 V200 M156 158 H244" stroke="#1a2332" stroke-width="4"/>
+  <path d="M186 128 Q200 116 214 128" fill="none" stroke="#b23a2e" stroke-width="4"/>
+</svg>

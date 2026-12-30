@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A salt shaker above blue waves, illustrating 咸 (salty)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- waves -->
+  <path d="M92 214 Q120 194 148 214 T204 214 T260 214 T316 214" fill="none" stroke="#7fb8d6" stroke-width="6" stroke-linecap="round"/>
+  <path d="M100 232 Q128 212 156 232 T212 232 T268 232 T324 232" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round"/>
+  <!-- shaker -->
+  <path d="M150 106 Q150 84 200 84 Q250 84 250 106 L242 192 Q200 208 158 192Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="5"/>
+  <path d="M150 106 H250" stroke="#b23a2e" stroke-width="8"/>
+  <circle cx="174" cy="88" r="3" fill="#1a2332"/><circle cx="200" cy="82" r="3" fill="#1a2332"/><circle cx="226" cy="88" r="3" fill="#1a2332"/>
+  <text x="200" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#c08a2e">S</text>
+  <path d="M170 178 H230" stroke="#1a2332" stroke-width="3"/>
+</svg>

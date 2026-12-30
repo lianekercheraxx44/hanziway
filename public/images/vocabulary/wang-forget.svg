@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A head with a question mark and a forgotten key, illustrating 忘 (forget)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- head -->
+  <path d="M126 218 V192 Q126 138 200 138 Q274 138 274 192 V218" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="176" cy="184" r="4" fill="#1a2332"/><circle cx="224" cy="184" r="4" fill="#1a2332"/>
+  <path d="M184 206 Q200 196 216 206" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- question -->
+  <path d="M278 48 C304 48 304 82 286 82 C274 82 278 66 290 68 M286 96 V106" fill="none" stroke="#b23a2e" stroke-width="6" stroke-linecap="round"/>
+  <!-- forgotten key -->
+  <circle cx="104" cy="152" r="16" fill="none" stroke="#c08a2e" stroke-width="6"/>
+  <path d="M104 168 V216 M104 196 H124 M104 212 H118" stroke="#c08a2e" stroke-width="6" stroke-linecap="round"/>
+</svg>

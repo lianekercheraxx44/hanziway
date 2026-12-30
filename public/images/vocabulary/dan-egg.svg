@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A white egg in a small cup, illustrating 蛋 (egg)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- egg -->
+  <path d="M200 58 C162 58 140 116 144 154 C148 194 176 210 200 210 C224 210 252 194 256 154 C260 116 238 58 200 58Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="5"/>
+  <path d="M172 98 Q160 124 162 146" fill="none" stroke="#f6d7c4" stroke-width="7" stroke-linecap="round"/>
+  <!-- cup -->
+  <path d="M126 184 H274 L258 224 H142Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <path d="M274 194 Q312 190 304 210 Q298 224 264 218" fill="none" stroke="#1a2332" stroke-width="5"/>
+  <path d="M110 70 V92 M100 81 H120" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+</svg>
