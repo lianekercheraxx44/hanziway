@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A swimmer with cap and goggles moving through blue water waves, illustrating 游泳 (to swim)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- swimmer head -->
+  <circle cx="186" cy="106" r="30" fill="#f6d7c4" stroke="#1a2332" stroke-width="5"/>
+  <path d="M158 100 A30 30 0 0 1 214 100 Q186 84 158 100Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="160" y="102" width="52" height="14" rx="7" fill="#7fb8d6" stroke="#1a2332" stroke-width="3"/>
+  <path d="M198 120 Q206 124 212 120" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- outstretched arm -->
+  <path d="M210 146 Q252 124 288 134" fill="none" stroke="#f6d7c4" stroke-width="18" stroke-linecap="round"/>
+  <path d="M210 146 Q252 124 288 134" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- water waves -->
+  <path d="M64 154 Q88 138 112 154 T160 154 T208 154 T256 154 T304 154 T336 154" fill="none" stroke="#7fb8d6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M64 182 Q88 166 112 182 T160 182 T208 182 T256 182 T304 182 T336 182" fill="none" stroke="#7fb8d6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M78 210 Q102 194 126 210 T174 210 T222 210 T270 210 T318 210" fill="none" stroke="#2f7d6e" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="286" cy="112" r="5" fill="#ffffff" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="304" cy="98" r="4" fill="#ffffff" stroke="#1a2332" stroke-width="2"/>
+</svg>

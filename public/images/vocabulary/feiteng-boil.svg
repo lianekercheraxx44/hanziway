@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A pot of vigorously bubbling water with steam and a flame beneath, illustrating 沸腾 (to boil)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- steam clouds -->
+  <path d="M150 76 Q136 62 150 48 Q160 36 176 44 Q188 30 204 42" fill="none" stroke="#7fb8d6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M222 70 Q212 54 228 44 Q242 34 254 48" fill="none" stroke="#7fb8d6" stroke-width="5" stroke-linecap="round"/>
+  <!-- tilted lid -->
+  <g transform="rotate(-14 210 104)">
+    <path d="M132 112 Q200 88 268 112Z" fill="#c08a2e" stroke="#1a2332" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="200" cy="90" r="8" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  </g>
+  <!-- pot -->
+  <path d="M112 124 L288 124 Q284 196 200 200 Q116 196 112 124Z" fill="#e9eef0" stroke="#1a2332" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="124" rx="88" ry="18" fill="#7fb8d6" stroke="#1a2332" stroke-width="5"/>
+  <!-- handles -->
+  <path d="M112 138 Q84 138 84 156 Q84 174 114 172" fill="none" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <path d="M288 138 Q316 138 316 156 Q316 174 286 172" fill="none" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <!-- bubbles -->
+  <circle cx="164" cy="122" r="9" fill="#ffffff" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="202" cy="116" r="11" fill="#ffffff" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="238" cy="124" r="8" fill="#ffffff" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="188" cy="134" r="5" fill="#ffffff" stroke="#1a2332" stroke-width="2"/>
+  <!-- flame -->
+  <path d="M200 232 Q180 218 188 206 Q194 212 198 204 Q204 192 212 206 Q222 218 200 232Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M200 226 Q192 218 198 210 Q204 214 200 226Z" fill="#f6c445"/>
+  <path d="M118 236 L282 236" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+</svg>

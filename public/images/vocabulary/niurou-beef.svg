@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Slices of cooked beef with marbling on a plate, illustrating 牛肉 (beef)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- plate -->
+  <ellipse cx="200" cy="152" rx="112" ry="62" fill="#ffffff" stroke="#1a2332" stroke-width="5"/>
+  <ellipse cx="200" cy="150" rx="88" ry="44" fill="#f4f1ea" stroke="#2f7d6e" stroke-width="3"/>
+  <!-- beef slices -->
+  <path d="M132 142 Q146 108 182 116 Q204 122 198 152 Q190 180 154 174 Q128 170 132 142Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M148 138 Q164 128 182 136 M148 156 Q166 148 184 154" fill="none" stroke="#f6d7c4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M186 130 Q206 102 240 114 Q266 124 256 152 Q246 178 212 172 Q184 166 186 130Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M204 130 Q222 122 240 130 M202 150 Q224 140 244 148" fill="none" stroke="#f6d7c4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M232 154 Q252 134 274 146 Q292 156 280 176 Q266 194 240 186 Q224 180 232 154Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M244 158 Q260 152 274 160" fill="none" stroke="#f6d7c4" stroke-width="4" stroke-linecap="round"/>
+  <!-- herb garnish -->
+  <path d="M118 118 Q138 96 158 112 Q140 132 118 118Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M116 118 L152 112" stroke="#1a2332" stroke-width="2"/>
+</svg>

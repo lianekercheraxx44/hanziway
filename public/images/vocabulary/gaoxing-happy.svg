@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A smiling round face with bright eyes and golden stars, illustrating 高兴 (happy)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- face -->
+  <circle cx="200" cy="134" r="70" fill="#f6c445" stroke="#1a2332" stroke-width="5"/>
+  <!-- happy arched eyes -->
+  <path d="M162 122 Q175 106 188 122" fill="none" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <path d="M212 122 Q225 106 238 122" fill="none" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <!-- cheeks -->
+  <ellipse cx="158" cy="146" rx="12" ry="8" fill="#b23a2e" opacity="0.75"/>
+  <ellipse cx="242" cy="146" rx="12" ry="8" fill="#b23a2e" opacity="0.75"/>
+  <!-- big smile -->
+  <path d="M166 150 Q200 192 234 150" fill="#b23a2e" stroke="#1a2332" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M178 164 Q200 178 222 164" fill="#f6d7c4" stroke="#1a2332" stroke-width="2"/>
+  <!-- stars -->
+  <path d="M108 74 L113 86 L126 88 L116 97 L119 110 L108 103 L97 110 L100 97 L90 88 L103 86Z" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M292 68 L296 78 L307 80 L299 87 L301 98 L292 92 L283 98 L285 87 L277 80 L288 78Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M300 172 L303 180 L312 182 L305 188 L307 196 L300 192 L293 196 L295 188 L288 182 L297 180Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="2"/>
+</svg>

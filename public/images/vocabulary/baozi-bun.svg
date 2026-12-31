@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A pleated white steamed bun on a bamboo steamer, illustrating 包子 (steamed bun)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- bun -->
+  <path d="M118 162 C118 112 152 78 200 78 C248 78 282 112 282 162 Q282 178 260 178 L140 178 Q118 178 118 162Z" fill="#ffffff" stroke="#1a2332" stroke-width="5"/>
+  <!-- pleats -->
+  <path d="M200 82 L200 114 M178 86 L188 118 M222 86 L212 118 M156 98 L176 124 M244 98 L224 124 M138 118 L166 134 M262 118 L234 134" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="200" cy="80" r="8" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <!-- bamboo steamer -->
+  <rect x="96" y="178" width="208" height="34" rx="8" fill="#c08a2e" stroke="#1a2332" stroke-width="5"/>
+  <path d="M108 192 L292 192 M108 202 L292 202" stroke="#1a2332" stroke-width="2"/>
+  <!-- steam wisps -->
+  <path d="M160 62 Q150 48 162 36 M200 56 Q190 42 202 30 M240 62 Q230 48 242 36" fill="none" stroke="#7fb8d6" stroke-width="4" stroke-linecap="round"/>
+</svg>

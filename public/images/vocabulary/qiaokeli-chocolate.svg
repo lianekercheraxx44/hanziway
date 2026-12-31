@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A chocolate bar divided into squares with one square broken off, illustrating 巧克力 (chocolate)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- chocolate bar -->
+  <rect x="110" y="66" width="180" height="132" rx="10" fill="#c08a2e" stroke="#1a2332" stroke-width="5"/>
+  <rect x="118" y="74" width="164" height="116" rx="4" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <!-- squares -->
+  <rect x="124" y="80" width="48" height="48" rx="4" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <rect x="180" y="80" width="48" height="48" rx="4" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <rect x="236" y="80" width="40" height="48" rx="4" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <rect x="124" y="136" width="48" height="48" rx="4" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <rect x="180" y="136" width="48" height="48" rx="4" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M236 136 L276 136 L276 184 L236 184Z" fill="#f6e3df" stroke="#1a2332" stroke-width="3" stroke-dasharray="6 5"/>
+  <!-- broken square -->
+  <g transform="rotate(20 310 200)">
+    <rect x="290" y="180" width="42" height="42" rx="4" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+    <path d="M298 188 L324 188 M298 196 L324 196" stroke="#f6d7c4" stroke-width="2"/>
+  </g>
+  <path d="M140 96 L156 96 M194 96 L210 96 M140 152 L156 152" stroke="#f6d7c4" stroke-width="3" stroke-linecap="round"/>
+</svg>

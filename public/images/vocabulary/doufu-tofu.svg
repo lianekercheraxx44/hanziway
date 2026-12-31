@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="White tofu cubes in a shallow bowl garnished with green onion, illustrating 豆腐 (tofu)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- bowl -->
+  <path d="M104 138 L296 138 Q290 202 200 206 Q110 202 104 138Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="138" rx="96" ry="22" fill="#e9eef0" stroke="#1a2332" stroke-width="5"/>
+  <!-- tofu cubes -->
+  <path d="M132 118 L166 108 L196 120 L162 132Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M132 118 L132 146 L162 158 L162 132Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M162 132 L162 158 L196 146 L196 120Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M196 104 L230 94 L260 106 L226 118Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M196 104 L196 132 L226 144 L226 118Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M226 118 L226 144 L260 132 L260 106Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M204 136 L238 126 L268 138 L234 150Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M204 136 L204 158 L234 168 L234 150Z" fill="#f4f1ea" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M234 150 L234 168 L268 156 L268 138Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- green onion garnish -->
+  <circle cx="176" cy="122" r="4" fill="#2f7d6e" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="240" cy="112" r="4" fill="#2f7d6e" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="232" cy="144" r="4" fill="#2f7d6e" stroke="#1a2332" stroke-width="2"/>
+  <path d="M126 206 L274 206" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+</svg>

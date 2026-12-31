@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A speech bubble holding a large question mark with a small lightbulb, illustrating 问题 (question / problem)">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- speech bubble -->
+  <path d="M106 76 Q106 60 124 60 L276 60 Q294 60 294 76 L294 168 Q294 184 276 184 L176 184 L136 214 L142 184 L124 184 Q106 184 106 168Z" fill="#ffffff" stroke="#1a2332" stroke-width="5" stroke-linejoin="round"/>
+  <!-- question mark drawn as shapes -->
+  <path d="M172 104 Q172 82 198 82 Q224 82 224 104 Q224 120 204 130 L204 140" fill="none" stroke="#b23a2e" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="204" cy="162" r="8" fill="#b23a2e"/>
+  <!-- small lightbulb -->
+  <circle cx="288" cy="70" r="18" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <rect x="281" y="86" width="14" height="10" rx="2" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M288 40 L288 48 M316 70 L308 70 M260 70 L268 70" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+</svg>
