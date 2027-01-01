@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Swirling breeze lines and floating leaves against a blue sky, representing air">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- soft cloud -->
+  <path d="M138 98 a18 18 0 0 1 18 -18 a24 24 0 0 1 44 -4 a18 18 0 0 1 16 22 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- wind swirls -->
+  <path d="M120 138 h110 a18 18 0 1 0 -18 -18" fill="none" stroke="#7fb8d6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M132 166 h134 a20 20 0 1 1 -20 20" fill="none" stroke="#2f7d6e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M150 192 h64" stroke="#7fb8d6" stroke-width="5" stroke-linecap="round"/>
+  <!-- floating leaves -->
+  <path d="M258 88 q24 -14 30 10 q-20 16 -30 -10 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M262 92 l22 2" stroke="#1a2332" stroke-width="2"/>
+  <path d="M116 188 q-20 -12 -26 10 q18 14 26 -10 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="282" cy="196" r="6" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+</svg>

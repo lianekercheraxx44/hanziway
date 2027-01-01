@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A person sitting up in bed with a rising sun and alarm clock, representing to get up">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- rising sun -->
+  <circle cx="286" cy="92" r="22" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+  <path d="M286 58 v-10 M250 92 h-10 M322 92 h10 M260 66 l-8 -8 M312 66 l8 -8" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+  <!-- bed -->
+  <path d="M104 190 h192 v20 h-192 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M108 150 h18 v40 h-18 Z" fill="#1a2332" stroke="#1a2332" stroke-width="4"/>
+  <rect x="126" y="168" width="150" height="22" rx="6" fill="#7fb8d6" stroke="#1a2332" stroke-width="4"/>
+  <rect x="126" y="140" width="24" height="50" rx="6" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <!-- sitting-up person -->
+  <circle cx="196" cy="118" r="18" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M180 112 q16 -18 32 0" fill="#1a2332"/>
+  <path d="M182 170 q0 -36 14 -36 q14 0 14 36 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M210 148 q18 12 26 20" fill="none" stroke="#1a2332" stroke-width="10" stroke-linecap="round"/>
+  <path d="M210 148 q18 12 26 20" fill="none" stroke="#f6d7c4" stroke-width="5" stroke-linecap="round"/>
+  <!-- alarm clock -->
+  <circle cx="282" cy="164" r="20" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <path d="M270 148 l-6 -6 M294 148 l6 -6" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <path d="M282 152 v12 l8 5" fill="none" stroke="#b23a2e" stroke-width="3" stroke-linecap="round"/>
+</svg>

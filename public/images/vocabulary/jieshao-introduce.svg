@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Two people shaking hands with a speech bubble, representing to introduce">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- speech bubble -->
+  <path d="M150 54 h100 a12 12 0 0 1 12 12 v30 a12 12 0 0 1 -12 12 h-68 l-16 14 v-14 h-16 a12 12 0 0 1 -12 -12 v-30 a12 12 0 0 1 12 -12 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="176" cy="81" r="4" fill="#b23a2e"/>
+  <circle cx="200" cy="81" r="4" fill="#c08a2e"/>
+  <circle cx="224" cy="81" r="4" fill="#2f7d6e"/>
+  <!-- left person -->
+  <circle cx="132" cy="146" r="21" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M112 140 q20 -22 40 0" fill="#1a2332"/>
+  <path d="M102 212 q0 -42 30 -42 q30 0 30 42 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- right person -->
+  <circle cx="268" cy="146" r="21" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M248 142 q20 -22 40 0" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <path d="M238 212 q0 -42 30 -42 q30 0 30 42 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- handshake -->
+  <path d="M156 182 q22 10 44 0 M244 182 q-22 10 -44 0" fill="none" stroke="#1a2332" stroke-width="12" stroke-linecap="round"/>
+  <path d="M156 182 q22 10 44 0 M244 182 q-22 10 -44 0" fill="none" stroke="#f6d7c4" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="200" cy="182" r="10" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+</svg>

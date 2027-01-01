@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A living room with a sofa, coffee table and tea cups">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- sofa -->
+  <rect x="112" y="116" width="176" height="54" rx="12" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="104" y="144" width="22" height="44" rx="8" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="274" y="144" width="22" height="44" rx="8" fill="#b23a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="134" y="136" width="70" height="28" rx="6" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <rect x="198" y="136" width="70" height="28" rx="6" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <!-- coffee table -->
+  <rect x="150" y="192" width="100" height="10" rx="4" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M164 202 v12 M236 202 v12" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- two tea cups -->
+  <path d="M174 174 h18 l-2 18 h-14 Z" fill="#ffffff" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M208 174 h18 l-2 18 h-14 Z" fill="#ffffff" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M180 166 q-3 -5 0 -9 M214 166 q-3 -5 0 -9" fill="none" stroke="#7fb8d6" stroke-width="3" stroke-linecap="round"/>
+  <!-- plant -->
+  <path d="M302 188 h22 l-4 24 h-14 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M313 188 q-16 -16 -6 -32 q14 8 6 32 M313 188 q16 -16 6 -32 q-14 8 -6 32" fill="#2f7d6e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+</svg>

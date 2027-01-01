@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A person pointing to themselves with a smiling face, illustrating oneself">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- body -->
+  <path d="M150 212 q0 -52 50 -52 q50 0 50 52 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="200" cy="112" r="32" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M170 104 q30 -28 60 0" fill="#1a2332" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="190" cy="114" r="3" fill="#1a2332"/>
+  <circle cx="210" cy="114" r="3" fill="#1a2332"/>
+  <path d="M191 126 q9 8 18 0" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- arm pointing to chest -->
+  <path d="M234 180 q-18 4 -30 -10" fill="none" stroke="#1a2332" stroke-width="14" stroke-linecap="round"/>
+  <path d="M234 180 q-18 4 -30 -10" fill="none" stroke="#f6d7c4" stroke-width="8" stroke-linecap="round"/>
+  <path d="M204 170 l-14 -6 v18 Z" fill="#f6d7c4" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <!-- focus arrows -->
+  <circle cx="200" cy="163" r="8" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <path d="M116 130 l18 0 M125 121 l9 9 l-9 9 M284 130 l-18 0 M275 121 l-9 9 l9 9" fill="none" stroke="#2f7d6e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

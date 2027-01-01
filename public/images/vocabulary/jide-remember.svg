@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A glowing lightbulb above an open notebook with a bookmark, representing to remember">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- lightbulb -->
+  <path d="M200 44 a32 32 0 0 0 -18 58 v12 h36 v-12 a32 32 0 0 0 -18 -58 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M186 124 h28 M189 134 h22" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 66 v22 M189 78 h22" stroke="#b23a2e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M150 60 l-10 -8 M250 60 l10 -8 M200 30 v-10" stroke="#c08a2e" stroke-width="4" stroke-linecap="round"/>
+  <!-- open notebook -->
+  <path d="M116 158 q42 -14 84 0 v54 q-42 -14 -84 0 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M284 158 q-42 -14 -84 0 v54 q42 -14 84 0 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M200 158 v54" stroke="#1a2332" stroke-width="4"/>
+  <path d="M132 178 h48 M132 192 h40 M220 178 h48 M220 192 h36" stroke="#7fb8d6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M248 144 v28 l8 -6 l8 6 v-28 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+</svg>

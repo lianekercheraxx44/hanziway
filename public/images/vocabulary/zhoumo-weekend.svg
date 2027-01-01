@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A calendar with Saturday and Sunday highlighted in red, representing the weekend">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- calendar -->
+  <rect x="118" y="66" width="164" height="140" rx="10" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <path d="M118 98 h164" stroke="#1a2332" stroke-width="4"/>
+  <path d="M158 66 v-14 M242 66 v-14" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <!-- weekday grid -->
+  <rect x="134" y="112" width="26" height="22" rx="4" fill="#eef1e6"/>
+  <rect x="166" y="112" width="26" height="22" rx="4" fill="#eef1e6"/>
+  <rect x="198" y="112" width="26" height="22" rx="4" fill="#eef1e6"/>
+  <rect x="230" y="112" width="26" height="22" rx="4" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <rect x="258" y="112" width="26" height="22" rx="4" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <rect x="134" y="146" width="26" height="22" rx="4" fill="#eef1e6"/>
+  <rect x="166" y="146" width="26" height="22" rx="4" fill="#eef1e6"/>
+  <rect x="198" y="146" width="26" height="22" rx="4" fill="#eef1e6"/>
+  <rect x="230" y="146" width="26" height="22" rx="4" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <rect x="258" y="146" width="26" height="22" rx="4" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <!-- red circle around weekend -->
+  <ellipse cx="257" cy="140" rx="46" ry="44" fill="none" stroke="#b23a2e" stroke-width="5"/>
+  <!-- header rings -->
+  <circle cx="152" cy="82" r="4" fill="#b23a2e"/>
+  <circle cx="176" cy="82" r="4" fill="#c08a2e"/>
+  <circle cx="200" cy="82" r="4" fill="#2f7d6e"/>
+</svg>

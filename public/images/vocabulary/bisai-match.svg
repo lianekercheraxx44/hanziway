@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A trophy and scoreboard for a competition or match">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- trophy -->
+  <path d="M156 76 h68 v34 a34 34 0 0 1 -68 0 Z" fill="#f6c445" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M156 86 h-18 q0 26 18 26 M224 86 h18 q0 26 -18 26" fill="none" stroke="#1a2332" stroke-width="4"/>
+  <path d="M190 144 v26 M170 170 h40 v14 h-40 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M154 184 h72" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <!-- star on cup -->
+  <path d="M190 90 l5 11 l12 1 l-9 8 l3 12 l-11 -6 l-11 6 l3 -12 l-9 -8 l12 -1 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <!-- scoreboard -->
+  <rect x="252" y="112" width="76" height="72" rx="8" fill="#1a2332" stroke="#1a2332" stroke-width="4"/>
+  <rect x="260" y="122" width="26" height="24" rx="3" fill="#f6c445"/>
+  <rect x="294" y="122" width="26" height="24" rx="3" fill="#7fb8d6"/>
+  <path d="M270 166 h40" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M290 112 V96" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="290" cy="92" r="6" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+</svg>

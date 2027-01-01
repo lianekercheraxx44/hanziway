@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A cardboard parcel with a delivery scooter and speed lines">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- speed lines -->
+  <path d="M94 178 h32 M86 194 h40 M100 210 h26" stroke="#7fb8d6" stroke-width="5" stroke-linecap="round"/>
+  <!-- parcel box -->
+  <path d="M150 120 l60 -26 l60 26 v62 l-60 26 l-60 -26 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 120 l60 26 l60 -26 M210 146 v62" fill="none" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M180 107 l60 26" stroke="#1a2332" stroke-width="4"/>
+  <rect x="192" y="132" width="36" height="26" rx="3" fill="#ffffff" stroke="#1a2332" stroke-width="3"/>
+  <path d="M200 142 h20 M200 150 h14" stroke="#b23a2e" stroke-width="3" stroke-linecap="round"/>
+  <!-- scooter -->
+  <circle cx="166" cy="206" r="14" fill="#1a2332" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="166" cy="206" r="5" fill="#ffffff"/>
+  <circle cx="252" cy="206" r="14" fill="#1a2332" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="252" cy="206" r="5" fill="#ffffff"/>
+  <path d="M166 206 h64 l-10 -20 h-36" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M208 186 l8 -28 h22" fill="none" stroke="#1a2332" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

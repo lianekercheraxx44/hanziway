@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A packed suitcase with a checklist, representing to prepare">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- suitcase body -->
+  <rect x="118" y="106" width="144" height="94" rx="12" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M170 106 V90 a10 10 0 0 1 10 -10 h40 a10 10 0 0 1 10 10 v16" fill="none" stroke="#1a2332" stroke-width="5"/>
+  <path d="M148 106 v94 M232 106 v94" stroke="#1a2332" stroke-width="4"/>
+  <rect x="128" y="196" width="14" height="12" rx="3" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <rect x="238" y="196" width="14" height="12" rx="3" fill="#c08a2e" stroke="#1a2332" stroke-width="3"/>
+  <!-- tags -->
+  <rect x="186" y="126" width="28" height="20" rx="4" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <path d="M196 126 v-8 h8 v8" fill="none" stroke="#1a2332" stroke-width="3"/>
+  <!-- checklist -->
+  <rect x="272" y="86" width="62" height="86" rx="6" fill="#ffffff" stroke="#1a2332" stroke-width="4"/>
+  <path d="M281 106 l4 4 l8 -9 M281 128 l4 4 l8 -9 M281 150 l4 4 l8 -9" fill="none" stroke="#b23a2e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M302 108 h22 M302 130 h22 M302 152 h22" stroke="#7fb8d6" stroke-width="3" stroke-linecap="round"/>
+</svg>
