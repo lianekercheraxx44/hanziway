@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A striped market stall awning with crates of fruit and vegetables">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- awning -->
+  <path d="M114 96 L286 96 L302 130 L98 130 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M142 96 l-10 34 h28 l10 -34 Z M198 96 v34 h28 v-34 Z M254 96 l10 34 h28 l-10 -34 Z" fill="#f4f1ea"/>
+  <!-- posts -->
+  <line x1="112" y1="130" x2="112" y2="206" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <line x1="288" y1="130" x2="288" y2="206" stroke="#1a2332" stroke-width="5" stroke-linecap="round"/>
+  <!-- counter -->
+  <rect x="106" y="176" width="188" height="32" rx="4" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <!-- produce crates -->
+  <rect x="126" y="150" width="64" height="26" rx="3" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="142" cy="144" r="11" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="166" cy="142" r="11" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <circle cx="182" cy="146" r="9" fill="#b23a2e" stroke="#1a2332" stroke-width="3"/>
+  <rect x="210" y="150" width="64" height="26" rx="3" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <path d="M222 148 q6 -20 16 -14 q8 -12 16 0 q14 -4 12 14 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+</svg>

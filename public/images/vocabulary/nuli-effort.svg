@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A determined person climbing steps toward a gold star">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- steps -->
+  <path d="M124 214 h44 v-24 h44 v-24 h44 v-24 h44" fill="none" stroke="#1a2332" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M124 214 h44 v-24 h44 v-24 h44 v-24 h44 v74 h-176 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <!-- climber -->
+  <circle cx="206" cy="106" r="19" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M188 102 q4 -20 18 -20 q14 0 18 20 q-10 -8 -18 -8 q-8 0 -18 8 Z" fill="#1a2332"/>
+  <path d="M196 124 q10 -16 22 -12 q16 6 10 26 l-8 24 -30 -6 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M214 162 l20 24 M194 158 l-14 18" fill="none" stroke="#1a2332" stroke-width="6" stroke-linecap="round"/>
+  <path d="M222 132 l22 -14" fill="none" stroke="#f6d7c4" stroke-width="6" stroke-linecap="round"/>
+  <!-- sweat drop -->
+  <path d="M232 96 q-6 10 0 14 q6 -4 0 -14 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="2"/>
+  <!-- goal star -->
+  <path d="M278 50 l6 13 14 2 -10 10 2 14 -12 -7 -12 7 2 -14 -10 -10 14 -2 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+</svg>

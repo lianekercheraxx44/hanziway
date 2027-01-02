@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A rectangular two-tone eraser beside a pencil and a clean erased line">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- erased pencil marks -->
+  <path d="M116 92 q24 -12 48 0" fill="none" stroke="#7fb8d6" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 8"/>
+  <path d="M236 92 q24 -12 48 0" fill="none" stroke="#7fb8d6" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 8"/>
+  <!-- eraser sleeve -->
+  <g transform="rotate(-12 200 140)">
+    <rect x="138" y="112" width="124" height="58" rx="8" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+    <rect x="176" y="112" width="52" height="58" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+    <line x1="188" y1="126" x2="216" y2="126" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="188" y1="140" x2="216" y2="140" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="188" y1="154" x2="208" y2="154" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- little crumbs -->
+  <circle cx="146" cy="192" r="5" fill="#f6d7c4" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="166" cy="204" r="4" fill="#f6d7c4" stroke="#1a2332" stroke-width="2"/>
+  <circle cx="256" cy="198" r="4" fill="#f6d7c4" stroke="#1a2332" stroke-width="2"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A wooden ruler with measurement ticks next to a small set square">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#eef1e6"/>
+  <!-- ruler diagonal -->
+  <g transform="rotate(-18 200 130)">
+    <rect x="110" y="106" width="180" height="44" rx="4" fill="#f6c445" stroke="#1a2332" stroke-width="4"/>
+    <g stroke="#1a2332" stroke-width="3" stroke-linecap="round">
+      <line x1="128" y1="106" x2="128" y2="124"/><line x1="146" y1="106" x2="146" y2="118"/>
+      <line x1="164" y1="106" x2="164" y2="124"/><line x1="182" y1="106" x2="182" y2="118"/>
+      <line x1="200" y1="106" x2="200" y2="124"/><line x1="218" y1="106" x2="218" y2="118"/>
+      <line x1="236" y1="106" x2="236" y2="124"/><line x1="254" y1="106" x2="254" y2="118"/>
+      <line x1="272" y1="106" x2="272" y2="124"/>
+    </g>
+  </g>
+  <!-- set square -->
+  <path d="M244 170 L316 170 L244 224 Z" fill="#7fb8d6" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M260 186 L298 186 L260 212 Z" fill="#e9eef0" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+</svg>

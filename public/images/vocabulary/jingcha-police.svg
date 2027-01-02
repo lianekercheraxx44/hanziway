@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A friendly police officer wearing a peaked cap with a badge">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- uniform shoulders -->
+  <path d="M130 210 q0 -56 70 -56 q70 0 70 56 Z" fill="#2f7d6e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M170 158 l30 26 30 -26" fill="none" stroke="#f6c445" stroke-width="4" stroke-linejoin="round"/>
+  <!-- head -->
+  <circle cx="200" cy="126" r="34" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <circle cx="188" cy="126" r="3" fill="#1a2332"/><circle cx="212" cy="126" r="3" fill="#1a2332"/>
+  <path d="M191 140 q9 7 18 0" fill="none" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- peaked cap -->
+  <path d="M160 102 q4 -38 40 -38 q36 0 40 38 Z" fill="#1a2332" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="152" y="96" width="96" height="12" rx="4" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <path d="M200 74 l12 6 v10 q0 8 -12 12 q-12 -4 -12 -12 v-10 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <!-- shoulder badge -->
+  <circle cx="258" cy="178" r="13" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <path d="M258 170 l3 7 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1 Z" fill="#b23a2e"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A vintage radio with a speaker grille, tuning dial and antenna">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- antenna -->
+  <line x1="260" y1="92" x2="312" y2="42" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="312" cy="42" r="5" fill="#b23a2e" stroke="#1a2332" stroke-width="2"/>
+  <!-- sound waves -->
+  <path d="M322 66 q16 14 0 28 M334 58 q26 22 0 44" fill="none" stroke="#c08a2e" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- radio case -->
+  <rect x="112" y="92" width="176" height="112" rx="14" fill="#c08a2e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="126" y="106" width="148" height="84" rx="8" fill="#f6d7c4" stroke="#1a2332" stroke-width="3"/>
+  <!-- speaker grille -->
+  <rect x="138" y="118" width="74" height="60" rx="5" fill="#e9eef0" stroke="#1a2332" stroke-width="3"/>
+  <g stroke="#1a2332" stroke-width="3" stroke-linecap="round">
+    <line x1="150" y1="132" x2="200" y2="132"/><line x1="150" y1="146" x2="200" y2="146"/>
+    <line x1="150" y1="160" x2="200" y2="160"/>
+  </g>
+  <!-- dial -->
+  <rect x="222" y="118" width="42" height="20" rx="3" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <line x1="242" y1="118" x2="242" y2="138" stroke="#b23a2e" stroke-width="3"/>
+  <circle cx="243" cy="162" r="14" fill="#2f7d6e" stroke="#1a2332" stroke-width="3"/>
+  <line x1="243" y1="162" x2="252" y2="154" stroke="#1a2332" stroke-width="3" stroke-linecap="round"/>
+  <!-- feet -->
+  <rect x="130" y="204" width="16" height="10" rx="3" fill="#1a2332"/>
+  <rect x="254" y="204" width="16" height="10" rx="3" fill="#1a2332"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="An open storybook with stars and a crescent moon rising above the pages">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#f6e3df"/>
+  <!-- open book -->
+  <path d="M200 168 q-38 -26 -78 -18 v-58 q40 -8 78 18 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M200 168 q38 -26 78 -18 v-58 q-40 -8 -78 18 Z" fill="#ffffff" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M122 184 q40 -8 78 18 q38 -26 78 -18" fill="none" stroke="#b23a2e" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#7fb8d6" stroke-width="3" stroke-linecap="round">
+    <line x1="140" y1="126" x2="182" y2="134"/><line x1="140" y1="142" x2="182" y2="150"/>
+    <line x1="218" y1="134" x2="260" y2="126"/><line x1="218" y1="150" x2="260" y2="142"/>
+  </g>
+  <!-- moon and stars -->
+  <path d="M236 66 a18 18 0 1 0 18 26 a15 15 0 1 1 -18 -26 Z" fill="#f6c445" stroke="#1a2332" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M158 74 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z" fill="#c08a2e" stroke="#1a2332" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M196 56 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z" fill="#b23a2e"/>
+</svg>

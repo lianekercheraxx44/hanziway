@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A small post office with an envelope sign and a blue street mailbox">
+  <rect width="400" height="260" rx="20" fill="#f4f1ea"/>
+  <circle cx="200" cy="130" r="96" fill="#e9eef0"/>
+  <!-- building -->
+  <rect x="122" y="92" width="140" height="104" fill="#f6d7c4" stroke="#1a2332" stroke-width="4"/>
+  <path d="M112 94 L192 52 L272 94 Z" fill="#b23a2e" stroke="#1a2332" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="162" y="70" width="60" height="18" rx="3" fill="#f6c445" stroke="#1a2332" stroke-width="3"/>
+  <!-- envelope sign -->
+  <rect x="154" y="110" width="76" height="40" rx="4" fill="#ffffff" stroke="#1a2332" stroke-width="3"/>
+  <path d="M154 112 l38 24 38 -24" fill="none" stroke="#b23a2e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- door -->
+  <rect x="178" y="158" width="28" height="38" fill="#2f7d6e" stroke="#1a2332" stroke-width="3"/>
+  <!-- mailbox -->
+  <rect x="270" y="140" width="38" height="56" rx="10" fill="#2f7d6e" stroke="#1a2332" stroke-width="4"/>
+  <rect x="278" y="152" width="22" height="6" rx="2" fill="#1a2332"/>
+  <path d="M274 196 v10 M304 196 v10" stroke="#1a2332" stroke-width="4" stroke-linecap="round"/>
+  <!-- flying envelope -->
+  <g transform="rotate(-16 310 96)">
+    <rect x="286" y="80" width="48" height="30" rx="3" fill="#ffffff" stroke="#1a2332" stroke-width="3"/>
+    <path d="M286 82 l24 16 24 -16" fill="none" stroke="#b23a2e" stroke-width="3"/>
+  </g>
+</svg>
